@@ -143,6 +143,10 @@ checksum-valid 7-digit integer, fleet controllers included.
 
 A typical site mixes a dozen planned vessels with background traffic.
 
+`global/atlantic` also carries the 22 **Imazu** encounter cases, one own ship and one to three
+targets each, in their own trip folders and activated one at a time with `traffic=imazu01` …
+`imazu22`. See [`config/simulation/global/atlantic/imazu/README.md`](../config/simulation/global/atlantic/imazu/README.md).
+
 ## Vehicles
 
 Six ship models in [`config/vehicle/ship/`](../config/vehicle/ship), referenced from a
