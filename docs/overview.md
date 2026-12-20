@@ -298,6 +298,18 @@ A scenario is addressed by country, location, weather and traffic. The engine's
 `$(MAP)`, `$(SIMULATION)`, `$(WEATHER)` and `$(TRAFFIC)` against the paths above, so
 adding a site is a matter of creating the three directories and their databases.
 
+To see what a site supports, ask its `cos.ini`:
+
+    python $COS_DIR/apps/coslaunch/coslaunch.py -c config/simulation/no/trondheim/cos.ini -list
+
+This prints the site's weather values (the folders whose databases exist) and its traffic tags (the
+`scenario=` tags of its enabled vessels, with vessel counts), marks the values the `cos.ini` sets,
+and exits 1 if one of them cannot run. `-list SITES` lists every site. `-environment` overrides are
+applied first, so an override can be checked before a run. The generator sweeps exactly these values,
+so a new tag or weather folder is picked up without code changes. Tags are matched as substrings of
+TRAFFIC, so keep them distinct (`imazu01`, not `imazu1`). `in/mumbai`, `lk/columbo` and
+`po/gdansk-coverage` have no map folder and are reported as not runnable.
+
 ## Generators
 
 The procedures that build and repair the assets live in this repository as Claude Code skills,

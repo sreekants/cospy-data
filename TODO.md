@@ -75,9 +75,11 @@ Measured 2026-09-26 against this tree (`90d211a` plus working changes) and the `
 
 - [ ] **Case 8 geometry** (untracked). Table D.1 of arXiv 2211.01004 gives case 8 the same targets as
       case 5. Check against Imazu (1987) or Sawada et al. (2021) and correct `case08/`.
-- [ ] **Collision threshold** (untracked). `config/conduct.yaml` records a collision only for
+- [x] **Collision threshold** (untracked). `config/conduct.yaml` recorded a collision only for
       centres within 1 m (`collision=1`), so 19 of 51 Imazu pairs that meet at the collision point
-      record none. Base it on hull size.
+      recorded none. Done 2026-12-19: hull-size footprints in cospy; 51 of 51 now recorded.
+- [ ] **`track` multiplier** (untracked). As a hull multiplier, `track=50` tracks container ships
+      14.7 km apart, so `fact_approach` fills with rows. Choose a value (e.g. 2).
 - [ ] **Small-angle crossings not classified** (untracked). Targets at φ = ±10° (cases 6, 12, 13, 14,
       17) collide but get no situation; ±15° do. Probably `theta_critical_cr` in
       `config/evaluator.yaml`.

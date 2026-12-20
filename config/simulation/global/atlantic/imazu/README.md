@@ -115,10 +115,16 @@ What this shows:
 - **Five pairs are never classified**: the targets at φ = ±10° starting about 1 nm abeam (case 6 TS1,
   12 TS3, 13 TS2, 14 TS1, 17 TS2), although they collide. The ±15° targets are classified. The likely
   cause is `theta_critical_cr: -10.0` in `config/evaluator.yaml`; not yet confirmed.
-- **Collisions are under-recorded.** `config/conduct.yaml` gives the Collision monitor `collision=1`:
-  a collision is a centre-to-centre distance under 1 m, sampled about once a second. Ships that pass
-  with centres metres apart, e.g. case 12 own ship and TS1 at 3.6 m, record none; case 15 records no
-  collision at all. A hull-size threshold would make the column meaningful.
+- **Collisions were under-recorded** in these runs: `fact_collision` counted only centres within 1 m.
+  **Fixed 2026-12-19** in cospy (`cos/math/geometry/Hull.py`, `maritime/conduct/collision/Collision.py`):
+  `interest`, `track` and `collision` in `config/conduct.yaml` are now multipliers of hull size, and a
+  collision is the length x beam footprints overlapping, recorded once per contact. Rerun of all 22
+  cases (`build/imazu-hull/`): **51 of 51** own ship/target pairs record one collision each, plus every
+  target/target pair; first contact 2083-2148 s, earlier than the centres meet because 294 m hulls touch
+  first (head-on about 28 s early at 10.3 m/s closing, overtaking about 93 s early at 3.1 m/s).
+- **`track=50` makes approaches meaningless at this scale**: a 50x container footprint is about 14.7 km
+  long, so a pair is "approaching" most of the run and `fact_approach` gets a row every `epoch=10` ticks
+  (case 1: 364 rows, clearance up to 14.3 km, against 4 rows before). The value needs choosing.
 - **Runs are not exactly repeatable**: case 1 recorded 15 violations in a trial run and 11 in the batch.
 
 ## Limits
