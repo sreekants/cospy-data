@@ -1,0 +1,147 @@
+# Description:  Busan local rules - traffic separation scheme (COLREG Rule 10)
+# Generated:    by .claude/skills/mapgen/legata_site.py from config/map/kr/busan/sea.s3db (MAPGEN §4.3); regenerate, do not edit
+# Zone:         (OwnShip,TrafficSeparationScheme) is the zone the vessel is in, of the types the ZoneRule module in rules.yaml watches
+
+# Rule 10(b)(i): proceed in Busan.TSS.Westbound.1 in its general direction of traffic flow (Westbound; simulator heading 199, 0 = east, y south) within 45 degrees; Rule 10(c): or cross it at right angles (within 15 degrees)
+clause['Busan.TSS.Westbound.1.Direction']:{
+    : {
+        condition: {
+            :((OwnShip,TrafficSeparationScheme).Name in ['Busan.TSS.Westbound.1.1']) and ((OwnShip,TrafficSeparationScheme).InRange == true) and (OwnShip.Velocity > 0.5)
+            }
+        assure: {
+            :(OwnShip.Heading in angle(154, 244)) or (OwnShip.Heading in angle(274, 304)) or (OwnShip.Heading in angle(94, 124))
+            }
+    }
+}
+
+# Rule 10(g): avoid anchoring in Busan.TSS.Westbound.1
+clause['Busan.TSS.Westbound.1.NoAnchoring']:{
+    : {
+        condition: {
+            :((OwnShip,TrafficSeparationScheme).Name in ['Busan.TSS.Westbound.1.1']) and ((OwnShip,TrafficSeparationScheme).InRange == true)
+            }
+        assure: {
+            :OwnShip.Status not in [Vessel.Status.ANCHORED]
+            }
+    }
+}
+
+# Speed limit 10 kn (5.14 m/s) in Busan.TSS.Westbound.1
+clause['Busan.TSS.Westbound.1.Speed']:{
+    : {
+        condition: {
+            :((OwnShip,TrafficSeparationScheme).Name in ['Busan.TSS.Westbound.1.1']) and ((OwnShip,TrafficSeparationScheme).InRange == true)
+            }
+        assure: {
+            :OwnShip.Velocity <= 5.14
+            }
+    }
+}
+
+# Rule 10(b)(i): proceed in Busan.TSS.SoutheastBound.2 in its general direction of traffic flow (SoutheastBound; simulator heading 55, 0 = east, y south) within 45 degrees; Rule 10(c): or cross it at right angles (within 15 degrees)
+clause['Busan.TSS.SoutheastBound.2.Direction']:{
+    : {
+        condition: {
+            :((OwnShip,TrafficSeparationScheme).Name in ['Busan.TSS.SoutheastBound.2.1']) and ((OwnShip,TrafficSeparationScheme).InRange == true) and (OwnShip.Velocity > 0.5)
+            }
+        assure: {
+            :(OwnShip.Heading in angle(10, 100)) or (OwnShip.Heading in angle(130, 160)) or (OwnShip.Heading in angle(310, 340))
+            }
+    }
+}
+
+# Rule 10(g): avoid anchoring in Busan.TSS.SoutheastBound.2
+clause['Busan.TSS.SoutheastBound.2.NoAnchoring']:{
+    : {
+        condition: {
+            :((OwnShip,TrafficSeparationScheme).Name in ['Busan.TSS.SoutheastBound.2.1']) and ((OwnShip,TrafficSeparationScheme).InRange == true)
+            }
+        assure: {
+            :OwnShip.Status not in [Vessel.Status.ANCHORED]
+            }
+    }
+}
+
+# Speed limit 10 kn (5.14 m/s) in Busan.TSS.SoutheastBound.2
+clause['Busan.TSS.SoutheastBound.2.Speed']:{
+    : {
+        condition: {
+            :((OwnShip,TrafficSeparationScheme).Name in ['Busan.TSS.SoutheastBound.2.1']) and ((OwnShip,TrafficSeparationScheme).InRange == true)
+            }
+        assure: {
+            :OwnShip.Velocity <= 5.14
+            }
+    }
+}
+
+# Rule 10(e): do not enter Busan.TSS.SeparationZone.1 except to cross, join or leave a lane, in an emergency, or to fish in it
+clause['Busan.TSS.SeparationZone.1.Entry']:{
+    : {
+        condition: {
+            :((OwnShip,TrafficSeparationScheme).Name in ['Busan.TSS.SeparationZone.1.1']) and ((OwnShip,TrafficSeparationScheme).InRange == true) and (OwnShip.Operation not in [Vessel.Operation.FISHING])
+            }
+        assure: {
+            :(OwnShip,TrafficSeparationScheme).InRange == false
+            }
+    }
+}
+
+# Rule 10(b)(i): proceed in Busan.TSS.NorthwestBound.3 in its general direction of traffic flow (NorthwestBound; simulator heading 223, 0 = east, y south) within 45 degrees; Rule 10(c): or cross it at right angles (within 15 degrees)
+clause['Busan.TSS.NorthwestBound.3.Direction']:{
+    : {
+        condition: {
+            :((OwnShip,TrafficSeparationScheme).Name in ['Busan.TSS.NorthwestBound.3.1']) and ((OwnShip,TrafficSeparationScheme).InRange == true) and (OwnShip.Velocity > 0.5)
+            }
+        assure: {
+            :(OwnShip.Heading in angle(178, 268)) or (OwnShip.Heading in angle(298, 328)) or (OwnShip.Heading in angle(118, 148))
+            }
+    }
+}
+
+# Rule 10(g): avoid anchoring in Busan.TSS.NorthwestBound.3
+clause['Busan.TSS.NorthwestBound.3.NoAnchoring']:{
+    : {
+        condition: {
+            :((OwnShip,TrafficSeparationScheme).Name in ['Busan.TSS.NorthwestBound.3.1']) and ((OwnShip,TrafficSeparationScheme).InRange == true)
+            }
+        assure: {
+            :OwnShip.Status not in [Vessel.Status.ANCHORED]
+            }
+    }
+}
+
+# Rule 10(b)(i): proceed in Busan.TSS.Southbound.4 in its general direction of traffic flow (Southbound; simulator heading 78, 0 = east, y south) within 45 degrees; Rule 10(c): or cross it at right angles (within 15 degrees)
+clause['Busan.TSS.Southbound.4.Direction']:{
+    : {
+        condition: {
+            :((OwnShip,TrafficSeparationScheme).Name in ['Busan.TSS.Southbound.4.1']) and ((OwnShip,TrafficSeparationScheme).InRange == true) and (OwnShip.Velocity > 0.5)
+            }
+        assure: {
+            :(OwnShip.Heading in angle(33, 123)) or (OwnShip.Heading in angle(153, 183)) or (OwnShip.Heading in angle(333, 3))
+            }
+    }
+}
+
+# Rule 10(g): avoid anchoring in Busan.TSS.Southbound.4
+clause['Busan.TSS.Southbound.4.NoAnchoring']:{
+    : {
+        condition: {
+            :((OwnShip,TrafficSeparationScheme).Name in ['Busan.TSS.Southbound.4.1']) and ((OwnShip,TrafficSeparationScheme).InRange == true)
+            }
+        assure: {
+            :OwnShip.Status not in [Vessel.Status.ANCHORED]
+            }
+    }
+}
+
+# Rule 10(e): do not enter Busan.TSS.SeparationZone.2 except to cross, join or leave a lane, in an emergency, or to fish in it
+clause['Busan.TSS.SeparationZone.2.Entry']:{
+    : {
+        condition: {
+            :((OwnShip,TrafficSeparationScheme).Name in ['Busan.TSS.SeparationZone.2.1']) and ((OwnShip,TrafficSeparationScheme).InRange == true) and (OwnShip.Operation not in [Vessel.Operation.FISHING])
+            }
+        assure: {
+            :(OwnShip,TrafficSeparationScheme).InRange == false
+            }
+    }
+}

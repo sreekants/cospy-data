@@ -6,7 +6,23 @@ Click an image to see it at full size. To regenerate the images, see [SNIPSIM.md
 <table>
 <tr>
 <td align="center" width="50%"><a href="images/be-antwerp.png" target="_blank"><img src="images/be-antwerp.png" width="400" alt="Antwerp"></a><br><b>Antwerp</b> · <code>be/antwerp</code></td>
-<td align="center" width="50%"><a href="images/de-bremen.png" target="_blank"><img src="images/de-bremen.png" width="400" alt="Bremen"></a><br><b>Bremen</b> · <code>de/bremen</code></td>
+<td align="center" width="50%"><a href="images/cn-dalian.png" target="_blank"><img src="images/cn-dalian.png" width="400" alt="Dalian"></a><br><b>Dalian</b> · <code>cn/dalian</code></td>
+</tr>
+<tr>
+<td align="center"><a href="images/cn-guangzhou.png" target="_blank"><img src="images/cn-guangzhou.png" width="400" alt="Guangzhou"></a><br><b>Guangzhou</b> · <code>cn/guangzhou</code></td>
+<td align="center"><a href="images/cn-ningbo.png" target="_blank"><img src="images/cn-ningbo.png" width="400" alt="Ningbo"></a><br><b>Ningbo</b> · <code>cn/ningbo</code></td>
+</tr>
+<tr>
+<td align="center"><a href="images/cn-qingdao.png" target="_blank"><img src="images/cn-qingdao.png" width="400" alt="Qingdao"></a><br><b>Qingdao</b> · <code>cn/qingdao</code></td>
+<td align="center"><a href="images/cn-shanghai.png" target="_blank"><img src="images/cn-shanghai.png" width="400" alt="Shanghai"></a><br><b>Shanghai</b> · <code>cn/shanghai</code></td>
+</tr>
+<tr>
+<td align="center"><a href="images/cn-shenzhen.png" target="_blank"><img src="images/cn-shenzhen.png" width="400" alt="Shenzhen"></a><br><b>Shenzhen</b> · <code>cn/shenzhen</code></td>
+<td align="center"><a href="images/cn-tianjin.png" target="_blank"><img src="images/cn-tianjin.png" width="400" alt="Tianjin"></a><br><b>Tianjin</b> · <code>cn/tianjin</code></td>
+</tr>
+<tr>
+<td align="center"><a href="images/cn-xiamen.png" target="_blank"><img src="images/cn-xiamen.png" width="400" alt="Xiamen"></a><br><b>Xiamen</b> · <code>cn/xiamen</code></td>
+<td align="center"><a href="images/de-bremen.png" target="_blank"><img src="images/de-bremen.png" width="400" alt="Bremen"></a><br><b>Bremen</b> · <code>de/bremen</code></td>
 </tr>
 <tr>
 <td align="center"><a href="images/dk-copenhagen.png" target="_blank"><img src="images/dk-copenhagen.png" width="400" alt="Copenhagen"></a><br><b>Copenhagen</b> · <code>dk/copenhagen</code></td>
@@ -17,31 +33,47 @@ Click an image to see it at full size. To regenerate the images, see [SNIPSIM.md
 <td align="center"><a href="images/fi-helsinki.png" target="_blank"><img src="images/fi-helsinki.png" width="400" alt="Helsinki"></a><br><b>Helsinki</b> · <code>fi/helsinki</code></td>
 </tr>
 <tr>
+<td align="center"><a href="images/hk-hongkong.png" target="_blank"><img src="images/hk-hongkong.png" width="400" alt="Hong Kong"></a><br><b>Hong Kong</b> · <code>hk/hongkong</code></td>
+<td align="center"><a href="images/jp-kobe.png" target="_blank"><img src="images/jp-kobe.png" width="400" alt="Kobe"></a><br><b>Kobe</b> · <code>jp/kobe</code></td>
+</tr>
+<tr>
+<td align="center"><a href="images/jp-nagoya.png" target="_blank"><img src="images/jp-nagoya.png" width="400" alt="Nagoya"></a><br><b>Nagoya</b> · <code>jp/nagoya</code></td>
+<td align="center"><a href="images/jp-tokyo.png" target="_blank"><img src="images/jp-tokyo.png" width="400" alt="Tokyo"></a><br><b>Tokyo</b> · <code>jp/tokyo</code></td>
+</tr>
+<tr>
+<td align="center"><a href="images/jp-yokohama.png" target="_blank"><img src="images/jp-yokohama.png" width="400" alt="Yokohama"></a><br><b>Yokohama</b> · <code>jp/yokohama</code></td>
+<td align="center"><a href="images/kr-busan.png" target="_blank"><img src="images/kr-busan.png" width="400" alt="Busan"></a><br><b>Busan</b> · <code>kr/busan</code></td>
+</tr>
+<tr>
+<td align="center"><a href="images/kr-ulsan.png" target="_blank"><img src="images/kr-ulsan.png" width="400" alt="Ulsan"></a><br><b>Ulsan</b> · <code>kr/ulsan</code></td>
 <td align="center"><a href="images/no-alesund.png" target="_blank"><img src="images/no-alesund.png" width="400" alt="Ålesund"></a><br><b>Ålesund</b> · <code>no/alesund</code></td>
+</tr>
+<tr>
 <td align="center"><a href="images/no-bergen.png" target="_blank"><img src="images/no-bergen.png" width="400" alt="Bergen"></a><br><b>Bergen</b> · <code>no/bergen</code></td>
-</tr>
-<tr>
 <td align="center"><a href="images/no-oslo.png" target="_blank"><img src="images/no-oslo.png" width="400" alt="Oslo"></a><br><b>Oslo</b> · <code>no/oslo</code></td>
+</tr>
+<tr>
 <td align="center"><a href="images/no-sture.png" target="_blank"><img src="images/no-sture.png" width="400" alt="Sture"></a><br><b>Sture</b> · <code>no/sture</code></td>
-</tr>
-<tr>
 <td align="center"><a href="images/no-tautra.png" target="_blank"><img src="images/no-tautra.png" width="400" alt="Tautra"></a><br><b>Tautra</b> · <code>no/tautra</code></td>
+</tr>
+<tr>
 <td align="center"><a href="images/no-trondheim.png" target="_blank"><img src="images/no-trondheim.png" width="400" alt="Trondheim"></a><br><b>Trondheim</b> · <code>no/trondheim</code></td>
-</tr>
-<tr>
 <td align="center"><a href="images/om-hormuz.png" target="_blank"><img src="images/om-hormuz.png" width="400" alt="Hormuz"></a><br><b>Hormuz</b> · <code>om/hormuz</code></td>
+</tr>
+<tr>
 <td align="center"><a href="images/po-gdansk.png" target="_blank"><img src="images/po-gdansk.png" width="400" alt="Gdańsk"></a><br><b>Gdańsk</b> · <code>po/gdansk</code></td>
-</tr>
-<tr>
 <td align="center"><a href="images/sg-singapore.png" target="_blank"><img src="images/sg-singapore.png" width="400" alt="Singapore"></a><br><b>Singapore</b> · <code>sg/singapore</code></td>
+</tr>
+<tr>
 <td align="center"><a href="images/tk-canakkale.png" target="_blank"><img src="images/tk-canakkale.png" width="400" alt="Çanakkale"></a><br><b>Çanakkale</b> · <code>tk/canakkale</code></td>
-</tr>
-<tr>
 <td align="center"><a href="images/tk-istanbul.png" target="_blank"><img src="images/tk-istanbul.png" width="400" alt="Istanbul"></a><br><b>Istanbul</b> · <code>tk/istanbul</code></td>
-<td align="center"><a href="images/tk-kavak-kandilli.png" target="_blank"><img src="images/tk-kavak-kandilli.png" width="400" alt="Kavak–Kandilli"></a><br><b>Kavak–Kandilli</b> · <code>tk/kavak-kandilli</code></td>
 </tr>
 <tr>
+<td align="center"><a href="images/tk-kavak-kandilli.png" target="_blank"><img src="images/tk-kavak-kandilli.png" width="400" alt="Kavak–Kandilli"></a><br><b>Kavak–Kandilli</b> · <code>tk/kavak-kandilli</code></td>
 <td align="center"><a href="images/tk-turkeli.png" target="_blank"><img src="images/tk-turkeli.png" width="400" alt="Türkeli"></a><br><b>Türkeli</b> · <code>tk/turkeli</code></td>
+</tr>
+<tr>
+<td align="center"><a href="images/tw-kaohsiung.png" target="_blank"><img src="images/tw-kaohsiung.png" width="400" alt="Kaohsiung"></a><br><b>Kaohsiung</b> · <code>tw/kaohsiung</code></td>
 <td></td>
 </tr>
 </table>
