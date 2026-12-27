@@ -1,0 +1,39 @@
+# Description:  HongKong local rules - restricted and regulated zones
+# Generated:    by .claude/skills/mapgen/legata_site.py from config/map/hk/hongkong/sea.s3db (MAPGEN §4.3); regenerate, do not edit
+# Zone:         (OwnShip,TrafficSeparationScheme) is the zone the vessel is in, of the types the ZoneRule module in rules.yaml watches
+
+# No fishing - restricted or precautionary area HongKong.PrecautionaryArea.1 (osm:way/186591205)
+clause['HongKong.PrecautionaryArea.1.NoFishing']:{
+    : {
+        condition: {
+            :((OwnShip,TrafficSeparationScheme).Name in ['HongKong.PrecautionaryArea.1.1']) and ((OwnShip,TrafficSeparationScheme).InRange == true) and (OwnShip.Operation in [Vessel.Operation.FISHING])
+            }
+        assure: {
+            :(OwnShip,TrafficSeparationScheme).InRange == false
+            }
+    }
+}
+
+# Military area: no entry (activation is not modelled, so always closed) - military area HongKong.MilitaryArea.CentralMilitaryDockInnerArea (osm:relation/14937827)
+clause['HongKong.MilitaryArea.CentralMilitaryDockInnerArea.NoEntry']:{
+    : {
+        condition: {
+            :((OwnShip,TrafficSeparationScheme).Name in ['HongKong.MilitaryArea.CentralMilitaryDockInnerArea.1']) and ((OwnShip,TrafficSeparationScheme).InRange == true)
+            }
+        assure: {
+            :(OwnShip,TrafficSeparationScheme).InRange == false
+            }
+    }
+}
+
+# Military area: no entry (activation is not modelled, so always closed) - military area HongKong.MilitaryArea.CentralMilitaryDockOuterArea (osm:relation/14937828)
+clause['HongKong.MilitaryArea.CentralMilitaryDockOuterArea.NoEntry']:{
+    : {
+        condition: {
+            :((OwnShip,TrafficSeparationScheme).Name in ['HongKong.MilitaryArea.CentralMilitaryDockOuterArea.1']) and ((OwnShip,TrafficSeparationScheme).InRange == true)
+            }
+        assure: {
+            :(OwnShip,TrafficSeparationScheme).InRange == false
+            }
+    }
+}

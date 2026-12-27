@@ -1,0 +1,99 @@
+# Description:  Busan local rules - restricted and regulated zones
+# Generated:    by .claude/skills/mapgen/legata_site.py from config/map/kr/busan/sea.s3db (MAPGEN §4.3); regenerate, do not edit
+# Zone:         (OwnShip,TrafficSeparationScheme) is the zone the vessel is in, of the types the ZoneRule module in rules.yaml watches
+
+# No anchoring - fairway Busan.Fairway.Channel1 (BusanNotice2026-124-Annex3)
+clause['Busan.Fairway.Channel1.NoAnchoring']:{
+    : {
+        condition: {
+            :((OwnShip,TrafficSeparationScheme).Name in ['Busan.Fairway.Channel1.1']) and ((OwnShip,TrafficSeparationScheme).InRange == true)
+            }
+        assure: {
+            :OwnShip.Status not in [Vessel.Status.ANCHORED]
+            }
+    }
+}
+
+# No anchoring - fairway Busan.Fairway.Channel2 (BusanNotice2026-124-Annex3)
+clause['Busan.Fairway.Channel2.NoAnchoring']:{
+    : {
+        condition: {
+            :((OwnShip,TrafficSeparationScheme).Name in ['Busan.Fairway.Channel2.1']) and ((OwnShip,TrafficSeparationScheme).InRange == true)
+            }
+        assure: {
+            :OwnShip.Status not in [Vessel.Status.ANCHORED]
+            }
+    }
+}
+
+# No anchoring - fairway Busan.Fairway.Channel4 (BusanNotice2026-124-Annex3)
+clause['Busan.Fairway.Channel4.NoAnchoring']:{
+    : {
+        condition: {
+            :((OwnShip,TrafficSeparationScheme).Name in ['Busan.Fairway.Channel4.1']) and ((OwnShip,TrafficSeparationScheme).InRange == true)
+            }
+        assure: {
+            :OwnShip.Status not in [Vessel.Status.ANCHORED]
+            }
+    }
+}
+
+# No anchoring - restricted or precautionary area Busan.PrecautionaryArea.NoAnchoringOuterHarbour (BusanNotice2026-124-Annex2)
+clause['Busan.PrecautionaryArea.NoAnchoringOuterHarbour.NoAnchoring']:{
+    : {
+        condition: {
+            :((OwnShip,TrafficSeparationScheme).Name in ['Busan.PrecautionaryArea.NoAnchoringOuterHarbour.1']) and ((OwnShip,TrafficSeparationScheme).InRange == true)
+            }
+        assure: {
+            :OwnShip.Status not in [Vessel.Status.ANCHORED]
+            }
+    }
+}
+
+# Speed limit 8 kn (4.12 m/s) - harbour Busan.Harbour.NorthInnerHarbour (BusanNotice2026-124-Annex5)
+clause['Busan.Harbour.NorthInnerHarbour.Speed']:{
+    : {
+        condition: {
+            :((OwnShip,TrafficSeparationScheme).Name in ['Busan.Harbour.NorthInnerHarbour.1', 'Busan.Harbour.NorthInnerHarbour.2', 'Busan.Harbour.NorthInnerHarbour.3', 'Busan.Harbour.NorthInnerHarbour.4']) and ((OwnShip,TrafficSeparationScheme).InRange == true)
+            }
+        assure: {
+            :OwnShip.Velocity <= 4.12
+            }
+    }
+}
+
+# Speed limit 8 kn (4.12 m/s) - speed-restricted reach Busan.SpeedZone.NorthOuterHarbour (BusanNotice2026-124-Annex5)
+clause['Busan.SpeedZone.NorthOuterHarbour.Speed']:{
+    : {
+        condition: {
+            :((OwnShip,TrafficSeparationScheme).Name in ['Busan.SpeedZone.NorthOuterHarbour.1']) and ((OwnShip,TrafficSeparationScheme).InRange == true)
+            }
+        assure: {
+            :OwnShip.Velocity <= 4.12
+            }
+    }
+}
+
+# Speed limit 8 kn (4.12 m/s) - speed-restricted reach Busan.SpeedZone.OryukdoBreakwaterPassage (BusanNotice2026-124-Annex5)
+clause['Busan.SpeedZone.OryukdoBreakwaterPassage.Speed']:{
+    : {
+        condition: {
+            :((OwnShip,TrafficSeparationScheme).Name in ['Busan.SpeedZone.OryukdoBreakwaterPassage.1', 'Busan.SpeedZone.OryukdoBreakwaterPassage.2']) and ((OwnShip,TrafficSeparationScheme).InRange == true)
+            }
+        assure: {
+            :OwnShip.Velocity <= 4.12
+            }
+    }
+}
+
+# Speed limit 8 kn (4.12 m/s) - speed-restricted reach Busan.SpeedZone.JodoBreakwaterPassage (BusanNotice2026-124-Annex5)
+clause['Busan.SpeedZone.JodoBreakwaterPassage.Speed']:{
+    : {
+        condition: {
+            :((OwnShip,TrafficSeparationScheme).Name in ['Busan.SpeedZone.JodoBreakwaterPassage.1']) and ((OwnShip,TrafficSeparationScheme).InRange == true)
+            }
+        assure: {
+            :OwnShip.Velocity <= 4.12
+            }
+    }
+}
