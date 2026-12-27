@@ -68,7 +68,7 @@ otherwise `del`.
 **Legata.** `clause['COLREG.Rule6.a.iii/Manoeuverability']`: when `OS.COLREG.Manoeuvrable is
 false` or `OS.COLREG.Stoppable is false` (OR'd lines), add `LowManoeuevrability`; otherwise `del`.
 
-**In the simulation.** Turning is bounded by `maneuverability.max_yaw_rate` (degrees per tick)
+**In the simulation.** Turning is bounded by `maneuverability.max_yaw_rate` (degrees per simulated second)
 and inertia by `physics.momentum`. Stopping distance is modelled only in Rule 19(b), from the
 IMO track-reach bound.
 
