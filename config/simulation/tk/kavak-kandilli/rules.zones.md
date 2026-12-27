@@ -1,4 +1,4 @@
-# Restricted and regulated sea zones – Kavak-Kandilli (Strait of Istanbul, Arnavutköy-Kandilli reach)
+# Restricted and regulated sea zones – Kavak-Kandilli (Strait of Istanbul, southern (Marmara) entrance, up to about Ortaköy)
 
 **Location:** `tk/kavak-kandilli`  
 **Compiled:** 2026-10-06, from the web sources listed below. Check current Notices to Mariners and national charts before relying on positions or rules.
@@ -8,12 +8,12 @@
 | Zone | Kind | Rule |
 |---|---|---|
 | Strait of Istanbul TSS lanes | Speed limit | 10 kn over ground through the strait. |
-| Vaniköy-Kanlıca reach | Overtaking | Overtaking barred outright by Turkish regulation (config/examiner/zones.yaml, named zone IstanbulStrait.Vanikoy.Kanlica); the reach starts at the north-east of this frame. Not drawn. |
 | Strait of Istanbul | Anchoring | Prohibited outside designated anchorages (Rule 10(g) clause in the lanes). |
-| Turkish Straits VTS, Kandilli sector | Reporting | Traffic control and reporting; not modelled. |
+| Southern anchorage | Anchorage | Deep-water anchorage (OpenStreetMap way 1110599068). |
+| Turkish Straits VTS | Reporting | Traffic control and reporting; not modelled. |
 | Turkish territorial sea | Jurisdiction | Marine Regions 12 nm belt. |
 
-**Gaps:** The legacy map (Kavak-Kandilli) was a tracing of this reach at about 6.1 m per legacy unit, rotated 1.3-1.8 deg from north; tk/kandilli, tk/kavak and tk/kavak-kandilli therefore share one regenerated frame. No local rules existed before.
+**Gaps:** Zones come from OpenStreetMap and Marine Regions for this frame.
 
 ## Zones in the map (`config/map/tk/kavak-kandilli/sea.s3db`)
 
@@ -26,7 +26,11 @@ Zone shapes other than the TSS (see `rules.tss.md`), in map cells, with the sett
 
 | Zone | Type | x | y | Settings |
 |---|---|---|---|---|
-| `Turkey.TerritorialSea.1` | Territorial sea (203000) | 0–1200 | 0–800 |  |
+| `Turkey.TerritorialSea.1` | 203000 | 0–1200 | 0–800 |  |
+| `KavakKandilli.Harbour.1` | 301000 | 360–552 | 176–340 |  |
+| `KavakKandilli.Harbour.2` | 301000 | 607–764 | 360–577 |  |
+| `KavakKandilli.Harbour.3` | 301000 | 894–945 | 758–800 |  |
+| `KavakKandilli.Anchorage.1.1` | 312000 | 109–478 | 474–800 | category=deep_water source=osm:way/1110599068 |
 
 ## Local rules (Legata)
 

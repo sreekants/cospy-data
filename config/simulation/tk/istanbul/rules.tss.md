@@ -1,4 +1,4 @@
-# Traffic separation schemes – Istanbul (Strait of Istanbul, Black Sea entrance; same frame as tk/turkeli)
+# Traffic separation schemes – Istanbul (Strait of Istanbul, middle reach, Arnavutköy to Tarabya)
 
 **Location:** `tk/istanbul`  
 **Status:** TSS inside the map frame (drawn in sea.s3db)  
@@ -7,22 +7,18 @@
 ## Schemes
 
 **Traffic separation scheme in the Strait of Istanbul** (Turkish Straits Maritime Traffic Regulations, IMO-adopted).
-The map covers the northern (Black Sea) entrance. North of the entrance the approach lanes run either side of a
-separation zone that widens towards the Black Sea; in the strait the lanes are divided by a separation line.
-Southbound traffic uses the western lane (European side), northbound the eastern lane (Asian side).
+This map covers the middle reach, Arnavutköy to Tarabya. Southbound traffic uses the western lane (European side), northbound the eastern lane (Asian side).
 
 Rules that apply in the scheme: speed over ground through the strait **10 kn** (may be exceeded only to keep
 steerage); **no overtaking** unless absolutely necessary, and then with permission from the Turkish Straits VTS
 (TSVTS); anchoring only in the designated anchorages, one of which lies off the northern entrance. Vessels report
-to TSVTS (Türkeli sector) before entering.
+to TSVTS before entering.
 
-**How the lanes are drawn.** OpenStreetMap gives the lane centrelines only inside the strait, the outer lane
-boundaries, the separation line and the approach separation zone. Each lane is the area between its outer boundary
-and the separation line, or the separation-zone wedge north of its apex (`config/.mapgen/turkeli/tss_lanes.py`).
+**How the lanes are drawn.** Each lane is the area between its outer OSM separation_boundary and the separation line or zone (`.claude/skills/mapgen/tss_lanes.py`).
 
 ## TSS in the map (`config/map/tk/istanbul/sea.s3db`)
 
-- Frame: centre of the legacy hand-drawn Istanbul map, whose land is the legacy Türkeli sketch; same frame as tk/turkeli (10.1 m per legacy unit from the Türkeli background fit) (41.237286N 29.137828E): 6 km W, 4 km S, 4 km N, 6 km E
+- Frame: 12 × 8 km at 10 m per map unit, centred 41.105 N 29.060 E (EPSG:32635, y axis south); chosen 2026-12-27, replacing the earlier frame
 - Grid: 1200,800 cells of 10.0 m, EPSG:32635, y axis south
 - TSS source: OpenStreetMap seamarks: lanes as faces of separation_boundary/separation_line/separation_zone edges crossed by separation_lane centrelines; separation_zone ways; ODbL; lanes rebuilt by mapgen tss_lanes.py: each lane between its outer separation_boundary and the separation_line or separation_zone side
 
@@ -30,9 +26,8 @@ Zones in `isohypses`, in map cells (the direction in each name is the lane's flo
 
 | Zone | x | y |
 |---|---|---|
-| `Istanbul.TSS.SeparationZone.1.1` | 559–824 | 0–529 |
-| `Istanbul.TSS.Northbound.1.1` | 400–839 | 377–800 |
-| `Istanbul.TSS.Southbound.2.1` | 349–589 | 329–800 |
+| `Istanbul.TSS.Northbound.1.1` | 527–845 | 0–800 |
+| `Istanbul.TSS.Southbound.2.1` | 503–789 | 0–800 |
 
 ## COLREG Rule 10 – how vessels must behave in a TSS
 

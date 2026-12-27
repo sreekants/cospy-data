@@ -1,4 +1,4 @@
-# Restricted and regulated sea zones – Istanbul (Strait of Istanbul, Black Sea entrance; same frame as tk/turkeli)
+# Restricted and regulated sea zones – Istanbul (Strait of Istanbul, middle reach, Arnavutköy to Tarabya)
 
 **Location:** `tk/istanbul`  
 **Compiled:** 2026-10-06, from the web sources listed below. Check current Notices to Mariners and national charts before relying on positions or rules.
@@ -9,11 +9,10 @@
 |---|---|---|
 | Strait of Istanbul TSS lanes | Speed limit | 10 kn over ground through the strait (applied to both lanes, including their approach parts). |
 | Strait of Istanbul | Overtaking | No overtaking unless absolutely necessary, with TSVTS permission (not modelled as a clause: no overtaking symbol in Legata yet). |
-| Northern entrance anchorage | Anchorage | Designated anchorage for the TSS (OpenStreetMap, deep water). Anchoring elsewhere in the scheme is prohibited (Rule 10(g) clause). |
-| Turkish Straits VTS, Türkeli sector | Reporting | Vessels report to TSVTS before entering; not modelled. |
+| Turkish Straits VTS | Reporting | Vessels report to TSVTS before entering; not modelled. |
 | Turkish territorial sea | Jurisdiction | Marine Regions 12 nm belt; Turkey publishes no internal waters in Marine Regions. |
 
-**Gaps:** The legacy Istanbul land was the legacy Türkeli sketch, so the regenerated map has the same frame as tk/turkeli. Legacy hand-written modules (rule/turkeli, marmara, bosphorus.legata) are kept with their own rule/score.yaml; they do not load, because that scorecard names concerns ("berthing risk", "hazardous transport") that config/examiner/zones.yaml does not map; they did not load before the regeneration either. The generated rules use rule/tss.score.yaml.
+**Gaps:** Zones come from OpenStreetMap and Marine Regions for this frame. The legacy hand-written modules (rule/turkeli, marmara, bosphorus.legata) are kept with rule/score.yaml; they do not load and name zones of the earlier map. The generated rules use rule/tss.score.yaml.
 
 ## Zones in the map (`config/map/tk/istanbul/sea.s3db`)
 
@@ -26,8 +25,10 @@ Zone shapes other than the TSS (see `rules.tss.md`), in map cells, with the sett
 
 | Zone | Type | x | y | Settings |
 |---|---|---|---|---|
-| `Turkey.TerritorialSea.1` | Territorial sea (203000) | 0–1200 | 0–800 |  |
-| `Istanbul.Anchorage.1.1` | Anchorage (312000) | 0–83 | 103–242 | category=deep_water |
+| `Turkey.TerritorialSea.1` | 203000 | 0–1200 | 0–800 |  |
+| `Istanbul.Harbour.1` | 301000 | 542–583 | 14–45 |  |
+| `Istanbul.Harbour.2` | 301000 | 550–605 | 290–327 |  |
+| `Istanbul.Harbour.3` | 301000 | 738–812 | 303–373 |  |
 
 ## Local rules (Legata)
 

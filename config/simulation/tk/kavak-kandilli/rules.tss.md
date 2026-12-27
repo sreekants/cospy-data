@@ -1,4 +1,4 @@
-# Traffic separation schemes – Kavak-Kandilli (Strait of Istanbul, Arnavutköy-Kandilli reach)
+# Traffic separation schemes – Kavak-Kandilli (Strait of Istanbul, southern (Marmara) entrance, up to about Ortaköy)
 
 **Location:** `tk/kavak-kandilli`  
 **Status:** TSS inside the map frame (drawn in sea.s3db)  
@@ -7,26 +7,23 @@
 ## Schemes
 
 **Traffic separation scheme in the Strait of Istanbul** (Turkish Straits Maritime Traffic Regulations, IMO-adopted).
-This frame covers the reach between Arnavutköy and Kandilli (centre 41.0580 N 29.0471 E). The lanes are divided by a
-separation line; southbound traffic uses the western lane (European side), northbound the eastern lane (Asian side).
-Speed over ground 10 kn; no overtaking unless absolutely necessary and then with TSVTS permission; Turkish Straits
-VTS (Kandilli sector) traffic control. Anchoring is prohibited in the strait outside designated anchorages.
+This map covers the southern (Marmara) entrance, up to about Ortaköy. Southbound traffic uses the western lane (European side), northbound the eastern lane (Asian side).
 
-**How the lanes are drawn.** Each lane is the area between its outer OSM separation_boundary and the separation line
-(`.claude/skills/mapgen/tss_lanes.py`). They coincide closely with the lanes of the legacy hand-drawn map.
+**How the lanes are drawn.** Each lane is the area between its outer OSM separation_boundary and the separation line or zone (`.claude/skills/mapgen/tss_lanes.py`).
 
 ## TSS in the map (`config/map/tk/kavak-kandilli/sea.s3db`)
 
-- Frame: centre of the legacy hand-drawn map (map units 600,400), georeferenced by fitting its traced coastline to the OSM Bosphorus coastline (6.15 m per legacy unit, rotated 1.3 deg, median 20 m) (41.058N 29.04712E): 3.66 km W, 2.44 km S, 2.44 km N, 3.66 km E
-- Grid: 1200,800 cells of 6.1 m, EPSG:32635, y axis south
+- Frame: 12 × 8 km at 10 m per map unit, centred 41.012 N 29.000 E (EPSG:32635, y axis south); chosen 2026-12-27, replacing the earlier frame
+- Grid: 1200,800 cells of 10.0 m, EPSG:32635, y axis south
 - TSS source: OpenStreetMap seamarks: lanes as faces of separation_boundary/separation_line/separation_zone edges crossed by separation_lane centrelines; separation_zone ways; ODbL; lanes rebuilt by mapgen tss_lanes.py: each lane between its outer separation_boundary and the separation_line or separation_zone side
 
 Zones in `isohypses`, in map cells (the direction in each name is the lane's flow):
 
 | Zone | x | y |
 |---|---|---|
-| `KavakKandilli.TSS.Northbound.1.1` | 211–798 | 0–800 |
-| `KavakKandilli.TSS.Southbound.2.1` | 119–739 | 0–800 |
+| `KavakKandilli.TSS.SeparationZone.1.1` | 496–526 | 768–800 |
+| `KavakKandilli.TSS.Northbound.1.1` | 512–953 | 0–800 |
+| `KavakKandilli.TSS.Southbound.2.1` | 320–902 | 0–800 |
 
 ## COLREG Rule 10 – how vessels must behave in a TSS
 
