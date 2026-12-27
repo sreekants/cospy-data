@@ -27,7 +27,7 @@ activity:
     activity            : "cargo" 
 
 maneuverability:
-    max_yaw_rate        : 10.0   # degrees per timestep
+    max_yaw_rate        : 10.0   # degrees per simulated second
     service_speed       : 10.80  # m/s (21 kn); source: MAN Energy Solutions, Propulsion trends in container vessels: Panamax and larger design speed presently 20-22 kn, midpoint
     steerage_speed      : 2.06   # m/s (4 kn); source: MAN Diesel & Turbo, Basic Principles of Ship Propulsion (2011): manoeuvring speed "often 3.5-4.5 knots", midpoint
 

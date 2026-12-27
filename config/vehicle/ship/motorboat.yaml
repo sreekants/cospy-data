@@ -28,7 +28,7 @@ activity:
     activity            : "recreation" 
 
 maneuverability:
-    max_yaw_rate        : 10.0   # degrees per timestep
+    max_yaw_rate        : 10.0   # degrees per simulated second
     service_speed       : 15.95  # m/s (31 kn); source: Botnia Targa 32, Volvo D4-300, broker listing: cruising 31 kn
     max_speed           : 20.58  # m/s (40 kn); source: Botnia Targa 32, Volvo D4-300, broker listing: maximum 40 kn
 
