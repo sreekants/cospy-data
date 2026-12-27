@@ -1,0 +1,4 @@
+id,t,x,y,z,sog,cog,action,comment
+1,0,15000.0,19328.1,0,2.0008,0,,"Imazu case 20 TS1: course 000, 0.389 x own speed; OS overtaking (OS gives way, R13)"
+2,0,15000.0,15000.0,0,2.0008,0,,collision point
+3,0,15000.0,3871.3,0,2.0008,0,,end of trip

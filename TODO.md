@@ -71,6 +71,21 @@ Measured 2026-09-26 against this tree (`90d211a` plus working changes) and the `
       passes (checked 2026-10-06). Under REQ.041 DOC-041-02, `Rw` now comes from the score file,
       so these blocks are themselves due for review.
 
+## 4a. Imazu cases (`global/atlantic/imazu/`, added 2026-12-19)
+
+- [ ] **Case 8 geometry** (untracked). Table D.1 of arXiv 2211.01004 gives case 8 the same targets as
+      case 5. Check against Imazu (1987) or Sawada et al. (2021) and correct `case08/`.
+- [x] **Collision threshold** (untracked). `config/conduct.yaml` recorded a collision only for
+      centres within 1 m (`collision=1`), so 19 of 51 Imazu pairs that meet at the collision point
+      recorded none. Done 2026-12-19: hull-size footprints in cospy; 51 of 51 now recorded.
+- [ ] **`track` multiplier** (untracked). As a hull multiplier, `track=50` tracks container ships
+      14.7 km apart, so `fact_approach` fills with rows. Choose a value (e.g. 2).
+- [ ] **Small-angle crossings not classified** (untracked). Targets at φ = ±10° (cases 6, 12, 13, 14,
+      17) collide but get no situation; ±15° do. Probably `theta_critical_cr` in
+      `config/evaluator.yaml`.
+- [ ] **Adversarial variants and an own ship under test.** Need a reactive target behaviour and an
+      external controller for own ship (cospy).
+
 ## 5. Examiner configuration
 
 - [ ] **Zone rules** — [COS.013](../cospy/bugs/COS.013.md). Record a source for every value in
