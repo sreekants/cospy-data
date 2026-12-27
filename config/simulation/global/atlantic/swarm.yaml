@@ -2,21 +2,22 @@
 # Settings for the fleets at global/atlantic, referenced from a controller's settings as
 # swarm=$(DB)/simulation/global/atlantic/swarm.yaml.
 # Units as the swarm uses them: metres, metres per simulated second, degrees per simulated second.
-# These values reproduce the behaviour before externalisation (2026-09-27); they are not
-# yet scaled to the ship model or the map, which is why fleets barely move on real-scale maps.
+# Speed: 12 m/s since 2026-12-27, a patrol craft at about 23 kn. Distances are three times
+# those of 2026-09-27 (18 m, 55 m), with the turn rate and separation weight of the other sites: at the old
+# values and this speed, members passed within 10 m of each other.
 
 prey:                         # fleet members, formation type 100000
-  speed: 0.5                  # m/s
-  maxTurnAngle: 9.0           # degrees per simulated second
-  minSeparation: 18.0         # m; closer neighbours are pushed away
-  minFlockDist: 55.0          # m; cohesion applies when the mean distance exceeds this
+  speed: 12                  # m/s
+  maxTurnAngle: 45.0          # degrees per simulated second
+  minSeparation: 54.0         # m; closer neighbours are pushed away
+  minFlockDist: 165.0         # m; cohesion applies when the mean distance exceeds this
   predatorSightDist: 100.0    # m; predators farther than this are ignored
   cohesion: 0.7               # steering weights
   alignment: 0.9
-  separation: 1.3
+  separation: 6.0
   flee: 2.5
 
 predator:                     # formation type 200000
-  speed: 0.5                  # m/s
+  speed: 12                  # m/s
   maxTurnAngle: 8.0           # degrees per simulated second
   killDist: 10.0              # m

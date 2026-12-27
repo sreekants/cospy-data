@@ -5,13 +5,14 @@
 # Speeds and distances were raised on 2026-09-29 from the pre-externalisation values (0.5 m/s,
 # 18 m apart), which barely moved fleets on real-scale maps.
 
-# Minimums for CViz, which draws this map at 37.5 m per pixel: members move at least 0.5 pixels
-# per simulated second (18.75 m/s) and keep at least 5 pixels (187.5 m) apart. To hold that,
-# minSeparation is 9 pixels, separation weighs 6 and prey turn up to 45 degrees per second: with
-# 7 pixels, weight 1.3 and 9 degrees they settled near 5 pixels and passed within 0.3 (2026-09-29).
+# Speed: 12 m/s since 2026-12-27, a patrol craft at about 23 kn. On CViz, which draws this map
+# at 37.5 m per pixel, members move 0.32 pixels per simulated second.
+# Members keep at least 5 pixels (187.5 m) apart. To hold that, minSeparation is 9 pixels, separation
+# weighs 6 and prey turn up to 45 degrees per second: with 7 pixels, weight 1.3 and 9 degrees they settled
+# near 5 pixels and passed within 0.3 (2026-09-29).
 
 prey:                         # fleet members, formation type 100000
-  speed: 18.8                  # m/s
+  speed: 12                  # m/s
   maxTurnAngle: 45.0           # degrees per simulated second
   minSeparation: 337.5         # m; closer neighbours are pushed away
   minFlockDist: 1031.3          # m; cohesion applies when the mean distance exceeds this
@@ -22,6 +23,6 @@ prey:                         # fleet members, formation type 100000
   flee: 2.5
 
 predator:                     # formation type 200000
-  speed: 18.8                  # m/s
+  speed: 12                  # m/s
   maxTurnAngle: 8.0           # degrees per simulated second
   killDist: 10.0              # m
