@@ -31,6 +31,21 @@ from them). See `cospy/docs/tools/coslaunch.md`.
 
 Full documentation: [docs/overview.md](docs/overview.md).
 
+## Coverage
+
+A scenario is one location with one weather type and one traffic level.
+
+| | Count |
+|---|---|
+| Maps | 74 |
+| Locations with a map, traffic and weather | 26 |
+| Weather types per location | 9 |
+| 25 locations × 9 weather × 4 traffic levels (`hdta`, `mdta`, `ldta`, `rdta`) | 900 |
+| `global/atlantic` × 9 weather × 7 traffic levels | 63 |
+| **Runnable scenarios** | **963** |
+
+Counted on 28 December 2026. "Runnable" means the required files exist and vessels are enabled for the traffic level; not every scenario has been run. Another 47 locations have traffic but no weather yet, and `se/stockholm` has a map only.
+
 ## Gallery
 
 <table>
