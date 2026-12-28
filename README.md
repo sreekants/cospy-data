@@ -38,13 +38,15 @@ A scenario is one location with one weather type and one traffic level.
 | | Count |
 |---|---|
 | Maps | 74 |
-| Locations with a map, traffic and weather | 26 |
-| Weather types per location | 9 |
-| 25 locations × 9 weather × 4 traffic levels (`hdta`, `mdta`, `ldta`, `rdta`) | 900 |
-| `global/atlantic` × 9 weather × 7 traffic levels | 63 |
-| **Runnable scenarios** | **963** |
+| Locations with a map, traffic and weather | 73 |
+| Weather types per location | up to 9; 5 to 9 are enabled |
+| Enabled combinations of location and weather | 539 |
+| × 4 traffic levels (`hdta`, `mdta`, `ldta`, `rdta`) | 2,156 |
+| `fleet` at 22 harbour locations | 167 |
+| `global/atlantic`: 22 Imazu cases and 4 other settings (`fleet`, `ctz`, `seasonal`, `vdta`) × 9 weather | 234 |
+| **Runnable scenarios** | **2,557** |
 
-Counted on 28 December 2026. "Runnable" means the required files exist and vessels are enabled for the traffic level; not every scenario has been run. Another 47 locations have traffic but no weather yet, and `se/stockholm` has a map only.
+Counted on 28 December 2026. "Runnable" means the required files exist, vessels are enabled for the traffic setting and the location's `scenarios.yaml` does not disable it; not every scenario has been run. `se/stockholm` has a map only, and `po/gdansk-coverage` has traffic but no map.
 
 ## Gallery
 

@@ -11,16 +11,16 @@ Counts below are measured from the tree, not aspirational.
 
 | | |
 |---|---|
-| Sites | 23 simulated, 24 mapped |
-| Countries | 12 simulated, 13 mapped |
-| Map databases | 72 (land · sea · sky per site) |
-| Weather databases | 207 (9 types × 23 sites; 18 of them empty placeholders, see [Weather](#weather)) |
-| Vessels | 34 per site |
-| Trip files | 249, plus 46 formation files |
-| Regulation automata | 48 COLREG, plus local rules for Istanbul |
-| Asset size | 28 MB (working files excluded, see [Layout](#layout)) |
+| Sites | 74 simulated, 74 mapped (73 both) |
+| Countries | 34 simulated, 35 mapped (counting `global`) |
+| Map databases | 225 (land · sea · sky per site, plus 3 extra) |
+| Weather databases | 657 (9 types × 73 sites) |
+| Vessels | 11 to 206 per site, median 34 |
+| Trip files | 876, plus 48 formation files |
+| Regulation automata | 48 COLREG, plus 42 local rule files at 30 sites |
+| Asset size | 153 MB (tracked files) |
 
-Measured 2026-09-27.
+Measured 2026-12-28.
 
 ---
 
@@ -74,9 +74,8 @@ so a vessel's track is comparable across them.
 
 ## Weather
 
-Nine conditions per site, each a generated force field stored as `environment.s3db`.
-Copenhagen and Çanakkale have the nine files but no rows yet: neither is in a climate zone, so
-their weather has not been generated.
+Nine conditions per site, each a generated force field stored as `environment.s3db`. A site's
+`scenarios.yaml` disables the conditions that do not occur there.
 
 | Type | Wind m/s | Waves Hs m | Visibility nm | Capsize band |
 |---|---|---|---|---|
@@ -94,7 +93,7 @@ Units are physical throughout — wind and current in m/s, waves as significant 
 metres, visibility in nautical miles, precipitation in mm/h water-equivalent.
 
 Each field carries three elements: **sea current**, **wind current** and **sea wave**,
-sampled on an 8 × 6 grid with land removed, with the current setting 20° to the right of
+sampled at points in the sea (random points at 70 sites, a grid at the older ones), with the current setting 20° to the right of
 the prevailing wind and a 15° per-sample jitter.
 
 **Capsize band** ties each condition to the wave-height bands in
@@ -119,16 +118,14 @@ Profiles, ranges and the generator settings are in
 
 ## Traffic
 
-34 vessels per site, defined in `simulation/<cc>/<loc>/vessel.s3db` with name, IMO, MMSI,
+11 to 206 vessels per site, defined in `simulation/<cc>/<loc>/vessel.s3db` with name, IMO, MMSI,
 dimensions, start position, weight, behaviour and settings.
 
 Traffic is composed from two things: a **behaviour class** that decides how a vessel moves,
-and a **trip file** that gives it a route. 249 trip files across the sites; a trip is a CSV
+and a **trip file** that gives it a route. 876 trip files across the sites; a trip is a CSV
 of waypoints with speeds and actions, and may loop.
 
-Every site currently carries the same 34-vessel set, first authored for Türkeli. Each site has
-its own copy of the trips and formations, repaired for its map by the `shiprepair` skill so
-that starts, waypoints and fleet members lie on water. Vessel identity is the IMO: a unique,
+Each site has its own vessels, trips and formations, placed on water for its map. Vessel identity is the IMO: a unique,
 checksum-valid 7-digit integer, fleet controllers included.
 
 | Behaviour | Typical use |
@@ -228,7 +225,7 @@ For fleet and multi-agent scenarios: `Boid`, `Swarm`, `Predator` and `Prey`, wit
 Loaded through four manifests: `rules.colreg.yaml` (42 modules), `rules.examiner.yaml`
 (17 concern examiners), `rules.risk.yaml`, and `rules.mass.yaml`.
 
-Jurisdictional overrides are per site: every one of the 23 sites carries its own
+Jurisdictional overrides are per site: every one of the 74 sites carries its own
 `rules.yaml` for local rules and `risk.yaml` for its loss matrix. The eight sites whose
 `risk.yaml` had no concern `weights` (the six added on 2026-09-27, Copenhagen and Çanakkale)
 now use Trondheim's, with equal weights pending expert values. Zone-local limits —
@@ -252,19 +249,21 @@ speed, overtaking, restricted cargo, under-keel margins — and the penalty scor
 Three databases per site. `sea.s3db` holds depth contours and jurisdictional and traffic
 zones as polygons; `land.s3db` the coastline; `sky.s3db` the overhead layer.
 
-15 088 sea polygons across all sites, by zone type:
+51 746 sea polygons across all sites, by zone type:
 
 | Type | Count | | Type | Count |
 |---|---|---|---|---|
-| `SHELF_PLAIN` (depth bands) | 10 094 | | `TRAFFIC_SEPARATION_SCHEME` | 36 |
-| `FJORD` (depth bands) | 4 414 | | `TERRITORIAL_SEA` | 23 |
-| `HARBOUR` | 287 | | `STRANDFLAT` | 12 |
-| `WATERWAY` | 94 | | `CONTIGUOUS_ZONE` | 6 |
-| `INTERNAL_WATERS` | 70 | | `SEPARATION_ZONE` | 6 |
-| `AREA_TO_AVOID` | 38 | | `EXCLUSIVE_ECONOMIC_ZONE` | 4 |
-| | | | `PRECAUTIONARY_AREA` | 4 |
+| `SHELF_PLAIN` (depth bands) | 46 700 | | `WATERWAY` | 101 |
+| `FJORD` (depth bands) | 3 155 | | `INTERNAL_WATERS` | 77 |
+| Type code 100000 | 678 | | `TRAFFIC_SEPARATION_SCHEME` | 76 |
+| `HARBOUR` | 439 | | `TERRITORIAL_SEA` | 52 |
+| `NATURE_RESERVE` | 231 | | `AREA_TO_AVOID` | 20 |
+| `ANCHORAGE` | 117 | | `MILITARY_AREA` | 22 |
+| `SEPARATION_ZONE` | 19 | | `SPEED_ZONE` | 10 |
+| `PRECAUTIONARY_AREA` | 32 | | `EXCLUSIVE_ECONOMIC_ZONE` | 10 |
+| | | | `CONTIGUOUS_ZONE` | 7 |
 
-Plus 1 115 land polygons.
+Plus 2 737 land polygons.
 
 Two kinds of map:
 
