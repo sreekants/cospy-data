@@ -50,14 +50,14 @@ clause['LosAngeles.TSS.Northbound.2.NoAnchoring']:{
     }
 }
 
-# Rule 10(b)(i): proceed in LosAngeles.TSS.SoutheastBound.3 in its general direction of traffic flow (SoutheastBound; simulator heading 45, 0 = east, y south) within 45 degrees; Rule 10(c): or cross it at right angles (within 15 degrees)
+# Rule 10(b)(i): proceed in LosAngeles.TSS.SoutheastBound.3 in its general direction of traffic flow (SoutheastBound; simulator heading 0, 0 = east, y south) within 45 degrees; Rule 10(c): or cross it at right angles (within 15 degrees)
 clause['LosAngeles.TSS.SoutheastBound.3.Direction']:{
     : {
         condition: {
             :((OwnShip,TrafficSeparationScheme).Name in ['LosAngeles.TSS.SoutheastBound.3.1']) and ((OwnShip,TrafficSeparationScheme).InRange == true) and (OwnShip.Velocity > 0.5)
             }
         assure: {
-            :(OwnShip.Heading in angle(0, 90)) or (OwnShip.Heading in angle(120, 150)) or (OwnShip.Heading in angle(300, 330))
+            :(OwnShip.Heading in angle(315, 45)) or (OwnShip.Heading in angle(75, 105)) or (OwnShip.Heading in angle(255, 285))
             }
     }
 }
@@ -74,14 +74,14 @@ clause['LosAngeles.TSS.SoutheastBound.3.NoAnchoring']:{
     }
 }
 
-# Rule 10(b)(i): proceed in LosAngeles.TSS.NorthwestBound.4 in its general direction of traffic flow (NorthwestBound; simulator heading 225, 0 = east, y south) within 45 degrees; Rule 10(c): or cross it at right angles (within 15 degrees)
+# Rule 10(b)(i): proceed in LosAngeles.TSS.NorthwestBound.4 in its general direction of traffic flow (NorthwestBound; simulator heading 180, 0 = east, y south) within 45 degrees; Rule 10(c): or cross it at right angles (within 15 degrees)
 clause['LosAngeles.TSS.NorthwestBound.4.Direction']:{
     : {
         condition: {
             :((OwnShip,TrafficSeparationScheme).Name in ['LosAngeles.TSS.NorthwestBound.4.1']) and ((OwnShip,TrafficSeparationScheme).InRange == true) and (OwnShip.Velocity > 0.5)
             }
         assure: {
-            :(OwnShip.Heading in angle(180, 270)) or (OwnShip.Heading in angle(300, 330)) or (OwnShip.Heading in angle(120, 150))
+            :(OwnShip.Heading in angle(135, 225)) or (OwnShip.Heading in angle(255, 285)) or (OwnShip.Heading in angle(75, 105))
             }
     }
 }

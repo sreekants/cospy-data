@@ -23,8 +23,8 @@
 #                        (0 = east, y south; TSS.SafeHeading), and either distance.
 
 location:
-  country: "in"
-  location: "mumbai"
+  country: in
+  location: mumbai
   sea:
     depth:
       nominal: 4000.0

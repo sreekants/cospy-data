@@ -7,3 +7,7 @@
 weight: 1.0
 basescore: 0.0
 scores:
+  Qingdao.TSS.Northbound.1.Direction: {concern: Violation.WrongDirection, penalty: 35}
+  Qingdao.TSS.Northbound.1.NoAnchoring: {concern: Violation.Anchoring, penalty: 15}
+  Qingdao.TSS.Southbound.2.Direction: {concern: Violation.WrongDirection, penalty: 35}
+  Qingdao.TSS.Southbound.2.NoAnchoring: {concern: Violation.Anchoring, penalty: 15}

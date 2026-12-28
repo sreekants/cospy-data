@@ -1,0 +1,71 @@
+location,average_vessels,basis,thirty_percent,cargo_calls_per_year,source,url
+ae/jebelali,100,AIS count,30,7734,Vesseltracker moored vessels: 102,https://www.vesseltracker.com/en/Port/
+bd/chittagong,110,AIS count,33,2330,"VesselFinder ships in port, 1 snapshot(s): 111",https://www.vesselfinder.com/ports/BDCGP001
+be/antwerp,685,AIS count,206,22760,"VesselFinder ships in port, 1 snapshot(s): 686",https://www.vesselfinder.com/ports/BEANR001
+ca/montreal,60,AIS count,18,,"VesselFinder ships in port, 1 snapshot: 62",https://www.vesselfinder.com/ports/CAMTR001
+ca/vancouver,15,estimate,4,,"VesselFinder Roberts Bank 10 in port, plus about 5 ferries and ships passing in the strait; the rest of the port of Vancouver is outside the map",https://www.vesselfinder.com/ports/CARTB002
+cn/dalian,75,AIS count,22,6968,"VesselFinder ships in port, 2 snapshot(s): 78 74",https://www.vesselfinder.com/ports/CNDLC001
+cn/guangzhou,40,AIS count,12,,"VesselFinder ships in port, 3 snapshot(s): 29 48 45",https://www.vesselfinder.com/ports/CNNSA001
+cn/ningbo,90,AIS count,27,18455,"VesselFinder ships in port, 4 snapshot(s): 96 89 88 83",https://www.vesselfinder.com/ports/CNNGB001
+cn/qingdao,65,AIS count,20,11381,"VesselFinder ships in port, 1 snapshot(s): 67",https://www.vesselfinder.com/ports/CNQDG001
+cn/shanghai,170,AIS count,51,,"VesselFinder ships in port, 2 snapshot(s): 112 233",https://www.vesselfinder.com/ports/CNSHG001
+cn/shenzhen,30,estimate,9,3421,Maritime Optima 14 in port x 2.1 (its median undercount against VesselFinder at 20 ports),https://maritimeoptima.com/public/ports/pages/CNYTN
+cn/tianjin,180,AIS count,54,11678,"VesselFinder ships in port, 2 snapshot(s): 145 219",https://www.vesselfinder.com/ports/CNTXG001
+cn/xiamen,65,estimate,20,7761,Maritime Optima 31 in port x 2.1 (its median undercount against VesselFinder at 20 ports),https://maritimeoptima.com/public/ports/pages/CNXAM
+de/bremen,110,AIS count,33,6729,"VesselFinder ships in port, 3 snapshot(s): 105 106 122",https://www.vesselfinder.com/ports/DEBRV001
+de/hamburg,380,AIS count,114,7965,"VesselFinder ships in port, 1 snapshot(s): 382",https://www.vesselfinder.com/ports/DEHAM001
+dk/copenhagen,150,estimate,45,4158,"Vesseltracker Copenhagen 111 moored, plus Malmo, Helsingborg and ships in the Sound",https://www.vesseltracker.com/en/Port/Copenhagen/Dashboard.html
+do/caucedo,15,estimate,4,,Maritime Optima 7 in port x 2.1 (its median undercount against VesselFinder at 20 ports),https://maritimeoptima.com/public/ports/pages/DOCAU
+es/barcelona,195,estimate,58,4557,Maritime Optima 92 in port x 2.1 (its median undercount against VesselFinder at 20 ports),https://maritimeoptima.com/public/ports/pages/ESBCN
+es/valencia,210,AIS count,63,3897,"VesselFinder ships in port, 2 snapshot(s): 211 210",https://www.vesselfinder.com/ports/ESVLC001
+fi/helsinki,40,estimate,12,916,Maritime Optima 18 in port x 2.1 (its median undercount against VesselFinder at 20 ports),https://maritimeoptima.com/public/ports/pages/FIHEL
+hk/hongkong,175,AIS count,52,16306,"VesselFinder ships in port, 1 snapshot(s): 173",https://www.vesselfinder.com/ports/HKHKG001
+id/jakarta,185,estimate,56,9315,Maritime Optima 87 in port x 2.1 (its median undercount against VesselFinder at 20 ports),https://maritimeoptima.com/public/ports/pages/IDTPP
+id/surabaya,135,estimate,40,6104,Maritime Optima 64 in port x 2.1 (its median undercount against VesselFinder at 20 ports),https://maritimeoptima.com/public/ports/pages/IDSUB
+in/mumbai,250,AIS count,75,,VesselFinder: Mumbai 206 + Nhava Sheva 46,https://vesselfinder.com/ports/INBOM001
+jm/kingston,30,AIS count,9,,Vesseltracker moored vessels: 36 25,https://www.vesseltracker.com/en/Port/Kingston (Jamaica)/Dashboard.html
+jp/kobe,90,AIS count,27,10594,"VesselFinder ships in port, 1 snapshot(s): 88",https://www.vesselfinder.com/ports/JPUKB001
+jp/nagoya,155,AIS count,46,16252,"VesselFinder ships in port, 2 snapshot(s): 155 159",https://www.vesselfinder.com/ports/JPNGO001
+jp/tokyo,60,AIS count,18,9502,"VesselFinder ships in port, 2 snapshot(s): 65 53",https://www.vesselfinder.com/ports/JPTYO001
+jp/yokohama,115,AIS count,34,15068,"VesselFinder ships in port, 3 snapshot(s): 103 119 129",https://www.vesselfinder.com/ports/JPYOK001
+kr/busan,455,AIS count,136,19994,"VesselFinder ships in port, 3 snapshot(s): 394 554 421",https://www.vesselfinder.com/ports/KRPUS001
+kr/ulsan,280,AIS count,84,11795,"VesselFinder ships in port, 2 snapshot(s): 333 226",https://www.vesselfinder.com/ports/KRUSN001
+lk/columbo,75,AIS count,22,,"VesselFinder ships in port, 2 snapshot(s): 72 78",https://www.vesselfinder.com/ports/LKCMB001
+mx/lazarocardenas,19,AIS count,6,,"VesselFinder ships in port, 2 snapshots: 18 20",https://www.vesselfinder.com/ports/MXLZC001
+mx/manzanillo,30,AIS count,9,,"VesselFinder ships in port, 3 snapshots: 24 30 36",https://www.vesselfinder.com/ports/MXZLO001
+mx/veracruz,60,estimate,18,,Maritime Optima 28 in port x 2.1 (its median undercount against VesselFinder at 20 ports),https://maritimeoptima.com/public/ports/pages/MXVER
+my/portklang,275,AIS count,82,11273,"VesselFinder ships in port, 1 snapshot(s): 276",https://www.vesselfinder.com/ports/MYPKG001
+my/tanjungpelepas,100,AIS count,30,6466,"VesselFinder ships in port, 1 snapshot(s): 101",https://www.vesselfinder.com/ports/MYTPP001
+nl/rotterdam,490,AIS count,147,32584,VesselFinder: Rotterdam 254 + Waalhaven 235,https://www.vesselfinder.com/ports/NLRTM001
+no/alesund,50,estimate,15,929,Maritime Optima 24 in port x 2.1 (its median undercount against VesselFinder at 20 ports),https://maritimeoptima.com/public/ports/pages/NOAES
+no/bergen,75,AIS count,22,1077,"VesselFinder ships in port, 2 snapshot(s): 76 70",https://www.vesselfinder.com/ports/NOBGO001
+no/oslo,105,AIS count,32,1193,"VesselFinder ships in port, 2 snapshot(s): 106 104",https://www.vesselfinder.com/ports/NOOSL001
+no/sture,3,estimate,1,,"318 tanker and cargo calls a year (IMF PortWatch) x about 1.5 days, plus passing ships",https://portwatch.imf.org
+no/tautra,5,estimate,2,,"part of the Trondheimsfjord; 536 cargo calls a year at Trondheim, plus fishing and leisure craft",https://portwatch.imf.org
+no/trondheim,19,estimate,6,536,Maritime Optima 9 in port x 2.1 (its median undercount against VesselFinder at 20 ports),https://maritimeoptima.com/public/ports/pages/NOTRD
+om/hormuz,65,estimate,20,1467,"about 130 transits a day in normal years, about 6 hours each inside the map, plus Mina Saqr and small craft; 2026 traffic is far lower because of the war",https://www.drorpoleg.com/charts/hormuz-shock/
+pa/balboa,145,AIS count,44,,"Vesseltracker moored vessels, anchorage included: 142 149",https://www.vesseltracker.com/en/Port/Balboa/Dashboard.html
+pa/colon,45,estimate,14,,Maritime Optima Cristobal 21 in port x 2.1 (its median undercount against VesselFinder at 20 ports),https://maritimeoptima.com/public/ports/pages/PACTB
+ph/manila,120,AIS count,36,8297,"VesselFinder ships in port, 1 snapshot(s): 119",https://www.vesselfinder.com/ports/PHMNL001
+pk/karachi,35,AIS count,10,1359,Vesseltracker moored vessels: 36,https://www.vesseltracker.com/en/Port/
+po/gdansk,230,AIS count,69,5554,VesselFinder: Gdansk 141 + Gdynia 82 and 96,https://www.vesselfinder.com/ports/PLGDN001
+pr/sanjuan,50,AIS count,15,,"VesselFinder ships in port, 1 snapshot: 48",https://www.vesselfinder.com/ports/PRSJU001
+th/laemchabang,50,AIS count,15,5410,"VesselFinder ships in port, 1 snapshot(s): 51",https://www.vesselfinder.com/ports/THLCH001
+tk/canakkale,25,estimate,8,161,"122 transits a day (44,468 in 2025), about 2 hours each inside the map, plus ferries and small craft",https://www.turkiyetoday.com/business/84640-ships-transit-turkiye-straits-in-2025-3214197
+tk/istanbul,20,estimate,6,,"110 transits a day (40,172 in 2025) at 10 kn, plus share of 900+ ferry trips a day and small craft",https://www.turkiyetoday.com/business/84640-ships-transit-turkiye-straits-in-2025-3214197
+tk/kandilli,10,estimate,3,,"110 transits a day (40,172 in 2025) at 10 kn, plus share of 900+ ferry trips a day and small craft",https://www.turkiyetoday.com/business/84640-ships-transit-turkiye-straits-in-2025-3214197
+tk/kavak,10,estimate,3,,"110 transits a day (40,172 in 2025) at 10 kn, plus share of 900+ ferry trips a day and small craft",https://www.turkiyetoday.com/business/84640-ships-transit-turkiye-straits-in-2025-3214197
+tk/kavak-kandilli,40,estimate,12,382,"110 transits a day (40,172 in 2025) at 10 kn, plus share of 900+ ferry trips a day and small craft",https://www.turkiyetoday.com/business/84640-ships-transit-turkiye-straits-in-2025-3214197
+tw/kaohsiung,310,AIS count,93,13044,Vesseltracker moored vessels: 281 342,https://www.vesseltracker.com/en/Port/
+us/charleston,125,AIS count,38,,"VesselFinder ships in port, 2 snapshots: 129 122",https://www.vesselfinder.com/ports/USCHS
+us/houston,45,estimate,14,,"Only 20 km of the channel is in the map: 52 deep-draft and 617 barge transits a day (Port Houston, January-October 2026), half of the barges assumed here, 1-2 hours each, plus about 20 moored; the whole port has about 357 (Vesseltracker)",https://porthouston.com/news-media-press/hsc-report/
+us/jacksonville,55,AIS count,16,,"VesselFinder ships in port, 1 snapshot: 55",https://www.vesselfinder.com/ports/USJAX001
+us/longbeach,120,AIS count,36,,"VesselFinder ships in port, 1 snapshot: 122; Los Angeles, partly in the same map, is not included",https://www.vesselfinder.com/ports/USLGB001
+us/losangeles,125,AIS count,38,,"VesselFinder ships in port, 1 snapshot: 123; Long Beach, partly in the same map, is not included",https://www.vesselfinder.com/ports/USLAX001
+us/newyork,410,AIS count,123,,"VesselFinder ships in port, 2 snapshots: 381 441",https://www.vesselfinder.com/ports/USNYC001
+us/oakland,65,estimate,20,,"VesselFinder Oakland 45 46, plus San Francisco: Maritime Optima 9 x 2.1 (its median undercount against VesselFinder at 20 ports)",https://www.vesselfinder.com/ports/USOAK001
+us/savannah,75,AIS count,22,,"VesselFinder ships in port, 3 snapshots: 78 71 78",https://www.vesselfinder.com/ports/USSAV001
+us/seattle,365,AIS count,110,,"VesselFinder ships in port, 1 snapshot: 363",https://www.vesselfinder.com/ports/USSEA
+us/virginia,230,AIS count,69,,"VesselFinder Norfolk ships in port, 1 snapshot: 231",https://www.vesselfinder.com/ports/USORF001
+vn/haiphong,375,AIS count,112,7340,Vesseltracker moored vessels: 470 276,https://www.vesseltracker.com/en/Port/
+vn/vungtau,115,AIS count,34,4183,VesselFinder Cai Mep 68 + Maritime Optima Vung Tau 49,https://www.vesselfinder.com/ports/VNCMT001

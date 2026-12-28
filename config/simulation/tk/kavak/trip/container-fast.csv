@@ -1,14 +1,17 @@
 id,t,x,y,z,sog,cog,action,comment
-1,0,485,552.3,0,0.8197,0,,"rerouted by soak: moved from 420 5; soak plan fix: moved from 390 49.2, a waypoint another vessel shares; rerouted by soak: moved from 335.8 23.4"
-2,0,207.3,760.9,0,0.8197,0,,rerouted by soak: via water
-3,0,314.1,770,0,0.8197,0,,rerouted by soak: via water
-4,0,114,754.5,0,0.8197,0,,rerouted by soak: via water
-5,0,139.1,705.2,0,0.8197,0,,rerouted by soak: via water
-6,0,125.9,721,0,0.8197,0,,rerouted by soak: via water
-7,0,128.2,755,0,0.8197,0,,rerouted by soak: via water
-8,0,394.8,656.4,0,0.8197,0,,rerouted by soak: via water
-9,0,475.9,445.8,0,0.8197,0,,"soak plan fix: moved from 540 509, a waypoint another vessel shares"
-10,0,381.5,762.3,0,0.8197,0,,
-11,0,458.8,435.6,0,0.8197,0,,"rerouted by soak: via water; soak plan fix: moved from 769.2 663.6, a waypoint another vessel shares; rerouted by soak: moved from 802.4 778.9"
-12,0,695.1,198.6,0,0.8197,0,,rerouted by soak: via water
-13,0,617.8,450.5,0,0.8197,0,,"rerouted by soak: moved from 930 5; soak plan fix: moved from 1038 49.2, a waypoint another vessel shares"
+1,0,752.4,44.4,0,0.8197,0,,Start
+2,0,673.2,44.4,0,0.8197,0,,
+3,0,610.8,181.2,0,0.8197,0,,
+4,0,606,238.8,0,0.8197,0,,
+5,0,426,574.8,0,0.8197,0,,
+6,0,361.2,627.6,0,0.8197,0,,
+7,0,315.6,716.4,0,0.8197,0,,
+8,0,351.6,752.4,0,0.8197,0,,Turning point
+9,0,406.8,656.4,0,0.8197,0,,
+10,0,546,529.2,0,0.8197,0,,
+11,0,625.2,265.2,0,0.8197,0,,
+12,0,651.6,188.4,0,0.8197,0,,
+13,0,658.8,140.4,0,0.8197,0,,
+14,0,706.8,61.2,0,0.8197,0,,
+15,0,733.2,44.4,0,0.8197,0,,
+16,0,752.4,44.4,0,0.8197,0,,Back at the start

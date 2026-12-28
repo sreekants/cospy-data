@@ -1,0 +1,10 @@
+# Scenarios of this location that must not run (MAPGEN, "Disabled scenarios"). coslaunch stops with the
+# reason, and -list and the sweeps leave them out. Delete a line to enable it again.
+disabled:
+  weather:
+    snow:      'too warm: no day cold enough for snow in 2015-2024, coldest 24 C'
+    wind:      'no near gale (Beaufort 7, 13.9 m/s): strongest hourly wind in 2015-2024 13 m/s'
+    highsea:   'no near gale to raise a sea: strongest hourly wind in 2015-2024 13 m/s'
+    hurricane: 'no storm of hurricane strength within 150 km since 1980'
+notes:
+  - 'Grounding results are not valid here: the depths of the open data map are far shallower than the dredged channel to the container terminals. Ships are routed through them at reduced draught.'

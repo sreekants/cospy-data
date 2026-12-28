@@ -1,0 +1,51 @@
+# Description:  Tianjin local rules - traffic separation scheme (COLREG Rule 10)
+# Generated:    by .claude/skills/mapgen/legata_site.py from config/map/cn/tianjin/sea.s3db (MAPGEN §4.3); regenerate, do not edit
+# Zone:         (OwnShip,TrafficSeparationScheme) is the zone the vessel is in, of the types the ZoneRule module in rules.yaml watches
+
+# Rule 10(b)(i): proceed in Tianjin.TSS.Eastbound.1 in its general direction of traffic flow (Eastbound; simulator heading 14, 0 = east, y south) within 45 degrees; Rule 10(c): or cross it at right angles (within 15 degrees)
+clause['Tianjin.TSS.Eastbound.1.Direction']:{
+    : {
+        condition: {
+            :((OwnShip,TrafficSeparationScheme).Name in ['Tianjin.TSS.Eastbound.1.1']) and ((OwnShip,TrafficSeparationScheme).InRange == true) and (OwnShip.Velocity > 0.5)
+            }
+        assure: {
+            :(OwnShip.Heading in angle(329, 59)) or (OwnShip.Heading in angle(89, 119)) or (OwnShip.Heading in angle(269, 299))
+            }
+    }
+}
+
+# Rule 10(g): avoid anchoring in Tianjin.TSS.Eastbound.1
+clause['Tianjin.TSS.Eastbound.1.NoAnchoring']:{
+    : {
+        condition: {
+            :((OwnShip,TrafficSeparationScheme).Name in ['Tianjin.TSS.Eastbound.1.1']) and ((OwnShip,TrafficSeparationScheme).InRange == true)
+            }
+        assure: {
+            :OwnShip.Status not in [Vessel.Status.ANCHORED]
+            }
+    }
+}
+
+# Rule 10(b)(i): proceed in Tianjin.TSS.Westbound.2 in its general direction of traffic flow (Westbound; simulator heading 194, 0 = east, y south) within 45 degrees; Rule 10(c): or cross it at right angles (within 15 degrees)
+clause['Tianjin.TSS.Westbound.2.Direction']:{
+    : {
+        condition: {
+            :((OwnShip,TrafficSeparationScheme).Name in ['Tianjin.TSS.Westbound.2.1']) and ((OwnShip,TrafficSeparationScheme).InRange == true) and (OwnShip.Velocity > 0.5)
+            }
+        assure: {
+            :(OwnShip.Heading in angle(149, 239)) or (OwnShip.Heading in angle(269, 299)) or (OwnShip.Heading in angle(89, 119))
+            }
+    }
+}
+
+# Rule 10(g): avoid anchoring in Tianjin.TSS.Westbound.2
+clause['Tianjin.TSS.Westbound.2.NoAnchoring']:{
+    : {
+        condition: {
+            :((OwnShip,TrafficSeparationScheme).Name in ['Tianjin.TSS.Westbound.2.1']) and ((OwnShip,TrafficSeparationScheme).InRange == true)
+            }
+        assure: {
+            :OwnShip.Status not in [Vessel.Status.ANCHORED]
+            }
+    }
+}

@@ -1,0 +1,6 @@
+# Scenarios of this location that must not run (MAPGEN, "Disabled scenarios"). coslaunch stops with the
+# reason, and -list and the sweeps leave them out. Delete a line to enable it again.
+disabled:
+  weather:
+    snow:      'too warm: 2 days cold enough for snow in 2015-2024, coldest -7 C'
+    highsea:   'sheltered: the strongest winds raise 1.5 m waves here, a rough sea starts at 2.5 m'

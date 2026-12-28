@@ -1,0 +1,8 @@
+# Scenarios of this location that must not run (MAPGEN, "Disabled scenarios"). coslaunch stops with the
+# reason, and -list and the sweeps leave them out. Delete a line to enable it again.
+disabled:
+  weather:
+    highsea:   'sheltered: the strongest winds raise 0.6 m waves here, a rough sea starts at 2.5 m'
+    hurricane: 'no storm of hurricane strength within 150 km since 1980'
+notes:
+  - 'Grounding results are not valid here: the depths of the open data map are far shallower than the dredged ship channel in the St Lawrence. Ships are routed through them at reduced draught.'

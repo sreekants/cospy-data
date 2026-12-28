@@ -28,3 +28,10 @@ location:
   sea:
     depth:
       nominal: 4000.0
+    tss:
+      safe_distance: 100.0
+      lanes:
+        Guangzhou.TSS.Northbound.1.1:
+          safe_heading: 251.0
+        Guangzhou.TSS.Southbound.2.1:
+          safe_heading: 71.0

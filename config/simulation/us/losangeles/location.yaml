@@ -34,8 +34,8 @@ location:
         LosAngeles.TSS.Northbound.2.1:
           safe_heading: 270.0
         LosAngeles.TSS.NorthwestBound.4.1:
-          safe_heading: 225.0
+          safe_heading: 180.0  # west along the lane as drawn here (the scheme turns northwest outside the map)
         LosAngeles.TSS.Southbound.1.1:
           safe_heading: 90.0
         LosAngeles.TSS.SoutheastBound.3.1:
-          safe_heading: 45.0
+          safe_heading: 0.0  # east along the lane as drawn here

@@ -33,5 +33,9 @@ location:
       lanes:
         HongKong.TSS.NortheastBound.1.1:
           safe_heading: 315.0
+        HongKong.TSS.NorthwestBound.3.1:
+          safe_heading: 226.0
+        HongKong.TSS.SoutheastBound.4.1:
+          safe_heading: 46.0
         HongKong.TSS.SouthwestBound.2.1:
           safe_heading: 135.0

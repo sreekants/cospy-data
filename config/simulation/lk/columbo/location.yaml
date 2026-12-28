@@ -23,8 +23,8 @@
 #                        (0 = east, y south; TSS.SafeHeading), and either distance.
 
 location:
-  country: "lk"
-  location: "columbo"
+  country: lk
+  location: columbo
   sea:
     depth:
       nominal: 4000.0

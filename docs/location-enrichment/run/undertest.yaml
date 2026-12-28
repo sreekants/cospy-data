@@ -1,0 +1,19 @@
+# Only the own ship is tested and recorded
+under_test:
+  - imo: 2389929          # True North
+telemetry:
+  fact_collision:            [own_ship, target_ship]
+  fact_approach:             [own_ship, target_ship]
+  fact_crossing:             [own_ship, target_ship]
+  fact_give_way:             [own_ship, target_ship]
+  fact_head_on:              [own_ship, target_ship]
+  fact_overtaking:           [own_ship, target_ship]
+  fact_stand_on:             [own_ship, target_ship]
+  fact_traffic:              [own_ship, target_ship]
+  fact_violation_assessment: [vessel_id]
+  fact_ro:                   [vessel_id]
+  fact_rl:                   [vessel_id]
+  fact_rw:                   [vessel_id]
+  fact_rr:                   [vessel_id]
+  fact_risk_assessment:      [vessel_id]
+  fact_capsize:              [vessel_id]

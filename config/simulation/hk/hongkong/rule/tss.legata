@@ -49,3 +49,51 @@ clause['HongKong.TSS.SouthwestBound.2.NoAnchoring']:{
             }
     }
 }
+
+# Rule 10(b)(i): proceed in HongKong.TSS.NorthwestBound.3 in its general direction of traffic flow (NorthwestBound; simulator heading 226, 0 = east, y south) within 45 degrees; Rule 10(c): or cross it at right angles (within 15 degrees)
+clause['HongKong.TSS.NorthwestBound.3.Direction']:{
+    : {
+        condition: {
+            :((OwnShip,TrafficSeparationScheme).Name in ['HongKong.TSS.NorthwestBound.3.1']) and ((OwnShip,TrafficSeparationScheme).InRange == true) and (OwnShip.Velocity > 0.5)
+            }
+        assure: {
+            :(OwnShip.Heading in angle(181, 271)) or (OwnShip.Heading in angle(301, 331)) or (OwnShip.Heading in angle(121, 151))
+            }
+    }
+}
+
+# Rule 10(g): avoid anchoring in HongKong.TSS.NorthwestBound.3
+clause['HongKong.TSS.NorthwestBound.3.NoAnchoring']:{
+    : {
+        condition: {
+            :((OwnShip,TrafficSeparationScheme).Name in ['HongKong.TSS.NorthwestBound.3.1']) and ((OwnShip,TrafficSeparationScheme).InRange == true)
+            }
+        assure: {
+            :OwnShip.Status not in [Vessel.Status.ANCHORED]
+            }
+    }
+}
+
+# Rule 10(b)(i): proceed in HongKong.TSS.SoutheastBound.4 in its general direction of traffic flow (SoutheastBound; simulator heading 46, 0 = east, y south) within 45 degrees; Rule 10(c): or cross it at right angles (within 15 degrees)
+clause['HongKong.TSS.SoutheastBound.4.Direction']:{
+    : {
+        condition: {
+            :((OwnShip,TrafficSeparationScheme).Name in ['HongKong.TSS.SoutheastBound.4.1']) and ((OwnShip,TrafficSeparationScheme).InRange == true) and (OwnShip.Velocity > 0.5)
+            }
+        assure: {
+            :(OwnShip.Heading in angle(1, 91)) or (OwnShip.Heading in angle(121, 151)) or (OwnShip.Heading in angle(301, 331))
+            }
+    }
+}
+
+# Rule 10(g): avoid anchoring in HongKong.TSS.SoutheastBound.4
+clause['HongKong.TSS.SoutheastBound.4.NoAnchoring']:{
+    : {
+        condition: {
+            :((OwnShip,TrafficSeparationScheme).Name in ['HongKong.TSS.SoutheastBound.4.1']) and ((OwnShip,TrafficSeparationScheme).InRange == true)
+            }
+        assure: {
+            :OwnShip.Status not in [Vessel.Status.ANCHORED]
+            }
+    }
+}

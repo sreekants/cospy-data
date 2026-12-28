@@ -1,20 +1,31 @@
 id,t,x,y,z,sog,cog,action,comment
-1,0,420.5,12.5,0,0.27,0,,
-2,0,302.5,274.5,0,0.27,0,,soak: routed through water with 240 m clearance (fast ship; the narrow gap by the causeway swung it aground)
-3,0,295.5,300.5,0,0.27,0,,soak: routed through water with 240 m clearance (fast ship; the narrow gap by the causeway swung it aground)
-4,0,291.5,304.5,0,0.27,0,,soak: routed through water with 240 m clearance (fast ship; the narrow gap by the causeway swung it aground)
-5,0,265.5,340.5,0,0.27,0,,soak: routed through water with 240 m clearance (fast ship; the narrow gap by the causeway swung it aground)
-6,0,265.5,351.5,0,0.27,0,,soak: routed through water with 240 m clearance (fast ship; the narrow gap by the causeway swung it aground)
-7,0,265.5,361.5,0,0.27,0,,
-8,0,433.5,487.5,0,0.27,0,,
-9,0,400.8,486.5,0,0.27,0,,
-10,0,271.5,367.5,0,0.27,0,,soak: routed through water with 240 m clearance (fast ship; the narrow gap by the causeway swung it aground)
-11,0,265.5,358.5,0,0.27,0,,soak: routed through water with 240 m clearance (fast ship; the narrow gap by the causeway swung it aground)
-12,0,265.5,351.5,0,0.27,0,,soak: routed through water with 240 m clearance (fast ship; the narrow gap by the causeway swung it aground)
-13,0,265.5,348.5,0,0.27,0,,
-14,0,274.5,321.5,0,0.27,0,,soak: routed through water with 240 m clearance (fast ship; the narrow gap by the causeway swung it aground)
-15,0,291.5,304.5,0,0.27,0,,soak: routed through water with 240 m clearance (fast ship; the narrow gap by the causeway swung it aground)
-16,0,302.5,293.5,0,0.27,0,,soak: routed through water with 240 m clearance (fast ship; the narrow gap by the causeway swung it aground)
-17,0,339.5,148.5,0,0.27,0,,soak: routed through water with 240 m clearance (fast ship; the narrow gap by the causeway swung it aground)
-18,0,412.5,75.4,0,0.27,0,,
-19,0,478.5,12.5,0,0.27,0,,
+1,0,476.5,7.5,0,0.27,0,,Start
+2,0,438.5,7.5,0,0.27,0,,
+3,0,417.5,11.5,0,0.27,0,,
+4,0,343.5,44.5,0,0.27,0,,
+5,0,267.5,127.5,0,0.27,0,,
+6,0,244.5,135.5,0,0.27,0,,
+7,0,220.5,138.5,0,0.27,0,,
+8,0,113.5,195.5,0,0.27,0,,
+9,0,93.5,215.5,0,0.27,0,,
+10,0,92.5,245.5,0,0.27,0,,
+11,0,72.5,278.5,0,0.27,0,,
+12,0,54.5,302.5,0,0.27,0,,
+13,0,28.5,351.5,0,0.27,0,,
+14,0,26.5,390.5,0,0.27,0,,
+15,0,7.5,425.5,0,0.27,0,,
+16,0,7.5,433.5,0,0.27,0,,Turning point
+17,0,25.5,409.5,0,0.27,0,,
+18,0,59.5,356.5,0,0.27,0,,
+19,0,61.5,305.5,0,0.27,0,,
+20,0,110.5,239.5,0,0.27,0,,
+21,0,137.5,209.5,0,0.27,0,,
+22,0,149.5,191.5,0,0.27,0,,
+23,0,171.5,185.5,0,0.27,0,,
+24,0,220.5,147.5,0,0.27,0,,
+25,0,260.5,139.5,0,0.27,0,,
+26,0,285.5,120.5,0,0.27,0,,
+27,0,351.5,47.5,0,0.27,0,,
+28,0,420.5,22.5,0,0.27,0,,
+29,0,450.5,10.5,0,0.27,0,,
+30,0,476.5,7.5,0,0.27,0,,Back at the start

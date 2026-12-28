@@ -13,3 +13,27 @@ clause['Kaohsiung.TSS.SeparationZone.1.Entry']:{
             }
     }
 }
+
+# Rule 10(b)(i): proceed in Kaohsiung.TSS.Northbound.1 in its general direction of traffic flow (Northbound; simulator heading 253, 0 = east, y south) within 45 degrees; Rule 10(c): or cross it at right angles (within 15 degrees)
+clause['Kaohsiung.TSS.Northbound.1.Direction']:{
+    : {
+        condition: {
+            :((OwnShip,TrafficSeparationScheme).Name in ['Kaohsiung.TSS.Northbound.1.1']) and ((OwnShip,TrafficSeparationScheme).InRange == true) and (OwnShip.Velocity > 0.5)
+            }
+        assure: {
+            :(OwnShip.Heading in angle(208, 298)) or (OwnShip.Heading in angle(328, 358)) or (OwnShip.Heading in angle(148, 178))
+            }
+    }
+}
+
+# Rule 10(g): avoid anchoring in Kaohsiung.TSS.Northbound.1
+clause['Kaohsiung.TSS.Northbound.1.NoAnchoring']:{
+    : {
+        condition: {
+            :((OwnShip,TrafficSeparationScheme).Name in ['Kaohsiung.TSS.Northbound.1.1']) and ((OwnShip,TrafficSeparationScheme).InRange == true)
+            }
+        assure: {
+            :OwnShip.Status not in [Vessel.Status.ANCHORED]
+            }
+    }
+}

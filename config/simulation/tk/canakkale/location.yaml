@@ -23,8 +23,15 @@
 #                        (0 = east, y south; TSS.SafeHeading), and either distance.
 
 location:
-  country: "tk"
-  location: "canakkale"
+  country: tk
+  location: canakkale
   sea:
     depth:
       nominal: 4000.0
+    tss:
+      safe_distance: 100.0
+      lanes:
+        Canakkale.TSS.NortheastBound.1.1:
+          safe_heading: 312.0
+        Canakkale.TSS.SouthwestBound.2.1:
+          safe_heading: 132.0

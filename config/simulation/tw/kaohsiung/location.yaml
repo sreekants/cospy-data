@@ -28,3 +28,8 @@ location:
   sea:
     depth:
       nominal: 4000.0
+    tss:
+      safe_distance: 100.0
+      lanes:
+        Kaohsiung.TSS.Northbound.1.1:
+          safe_heading: 253.0

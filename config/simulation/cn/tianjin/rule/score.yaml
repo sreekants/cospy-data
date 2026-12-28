@@ -7,3 +7,7 @@
 weight: 1.0
 basescore: 0.0
 scores:
+  Tianjin.TSS.Eastbound.1.Direction: {concern: Violation.WrongDirection, penalty: 35}
+  Tianjin.TSS.Eastbound.1.NoAnchoring: {concern: Violation.Anchoring, penalty: 15}
+  Tianjin.TSS.Westbound.2.Direction: {concern: Violation.WrongDirection, penalty: 35}
+  Tianjin.TSS.Westbound.2.NoAnchoring: {concern: Violation.Anchoring, penalty: 15}

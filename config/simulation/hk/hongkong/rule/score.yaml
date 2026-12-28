@@ -11,6 +11,10 @@ scores:
   HongKong.TSS.NortheastBound.1.NoAnchoring: {concern: Violation.Anchoring, penalty: 15}
   HongKong.TSS.SouthwestBound.2.Direction: {concern: Violation.WrongDirection, penalty: 35}
   HongKong.TSS.SouthwestBound.2.NoAnchoring: {concern: Violation.Anchoring, penalty: 15}
+  HongKong.TSS.NorthwestBound.3.Direction: {concern: Violation.WrongDirection, penalty: 35}
+  HongKong.TSS.NorthwestBound.3.NoAnchoring: {concern: Violation.Anchoring, penalty: 15}
+  HongKong.TSS.SoutheastBound.4.Direction: {concern: Violation.WrongDirection, penalty: 35}
+  HongKong.TSS.SoutheastBound.4.NoAnchoring: {concern: Violation.Anchoring, penalty: 15}
   HongKong.PrecautionaryArea.1.NoFishing: {concern: Violation.Fishing, penalty: 15}
   HongKong.MilitaryArea.CentralMilitaryDockInnerArea.NoEntry: {concern: Violation.MilitaryArea, penalty: 80}
   HongKong.MilitaryArea.CentralMilitaryDockOuterArea.NoEntry: {concern: Violation.MilitaryArea, penalty: 80}

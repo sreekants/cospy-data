@@ -1,0 +1,87 @@
+# Description:  Canakkale local rules - traffic separation scheme (COLREG Rule 10)
+# Generated:    by .claude/skills/mapgen/legata_site.py from config/map/tk/canakkale/sea.s3db (MAPGEN §4.3); regenerate, do not edit
+# Zone:         (OwnShip,TrafficSeparationScheme) is the zone the vessel is in, of the types the ZoneRule module in rules.yaml watches
+
+# Rule 10(e): do not enter Canakkale.TSS.SeparationZone.1 except to cross, join or leave a lane, in an emergency, or to fish in it
+clause['Canakkale.TSS.SeparationZone.1.Entry']:{
+    : {
+        condition: {
+            :((OwnShip,TrafficSeparationScheme).Name in ['Canakkale.TSS.SeparationZone.1.1']) and ((OwnShip,TrafficSeparationScheme).InRange == true) and (OwnShip.Operation not in [Vessel.Operation.FISHING])
+            }
+        assure: {
+            :(OwnShip,TrafficSeparationScheme).InRange == false
+            }
+    }
+}
+
+# Rule 10(b)(i): proceed in Canakkale.TSS.NortheastBound.1 in its general direction of traffic flow (NortheastBound; simulator heading 312, 0 = east, y south) within 45 degrees; Rule 10(c): or cross it at right angles (within 15 degrees)
+clause['Canakkale.TSS.NortheastBound.1.Direction']:{
+    : {
+        condition: {
+            :((OwnShip,TrafficSeparationScheme).Name in ['Canakkale.TSS.NortheastBound.1.1']) and ((OwnShip,TrafficSeparationScheme).InRange == true) and (OwnShip.Velocity > 0.5)
+            }
+        assure: {
+            :(OwnShip.Heading in angle(267, 357)) or (OwnShip.Heading in angle(27, 57)) or (OwnShip.Heading in angle(207, 237))
+            }
+    }
+}
+
+# Rule 10(g): avoid anchoring in Canakkale.TSS.NortheastBound.1
+clause['Canakkale.TSS.NortheastBound.1.NoAnchoring']:{
+    : {
+        condition: {
+            :((OwnShip,TrafficSeparationScheme).Name in ['Canakkale.TSS.NortheastBound.1.1']) and ((OwnShip,TrafficSeparationScheme).InRange == true)
+            }
+        assure: {
+            :OwnShip.Status not in [Vessel.Status.ANCHORED]
+            }
+    }
+}
+
+# Speed limit 10 kn (5.14 m/s) in Canakkale.TSS.NortheastBound.1
+clause['Canakkale.TSS.NortheastBound.1.Speed']:{
+    : {
+        condition: {
+            :((OwnShip,TrafficSeparationScheme).Name in ['Canakkale.TSS.NortheastBound.1.1']) and ((OwnShip,TrafficSeparationScheme).InRange == true)
+            }
+        assure: {
+            :OwnShip.Velocity <= 5.14
+            }
+    }
+}
+
+# Rule 10(b)(i): proceed in Canakkale.TSS.SouthwestBound.2 in its general direction of traffic flow (SouthwestBound; simulator heading 132, 0 = east, y south) within 45 degrees; Rule 10(c): or cross it at right angles (within 15 degrees)
+clause['Canakkale.TSS.SouthwestBound.2.Direction']:{
+    : {
+        condition: {
+            :((OwnShip,TrafficSeparationScheme).Name in ['Canakkale.TSS.SouthwestBound.2.1']) and ((OwnShip,TrafficSeparationScheme).InRange == true) and (OwnShip.Velocity > 0.5)
+            }
+        assure: {
+            :(OwnShip.Heading in angle(87, 177)) or (OwnShip.Heading in angle(207, 237)) or (OwnShip.Heading in angle(27, 57))
+            }
+    }
+}
+
+# Rule 10(g): avoid anchoring in Canakkale.TSS.SouthwestBound.2
+clause['Canakkale.TSS.SouthwestBound.2.NoAnchoring']:{
+    : {
+        condition: {
+            :((OwnShip,TrafficSeparationScheme).Name in ['Canakkale.TSS.SouthwestBound.2.1']) and ((OwnShip,TrafficSeparationScheme).InRange == true)
+            }
+        assure: {
+            :OwnShip.Status not in [Vessel.Status.ANCHORED]
+            }
+    }
+}
+
+# Speed limit 10 kn (5.14 m/s) in Canakkale.TSS.SouthwestBound.2
+clause['Canakkale.TSS.SouthwestBound.2.Speed']:{
+    : {
+        condition: {
+            :((OwnShip,TrafficSeparationScheme).Name in ['Canakkale.TSS.SouthwestBound.2.1']) and ((OwnShip,TrafficSeparationScheme).InRange == true)
+            }
+        assure: {
+            :OwnShip.Velocity <= 5.14
+            }
+    }
+}
