@@ -1,0 +1,15 @@
+# Description:  Balboa local rules - restricted and regulated zones
+# Generated:    by .claude/skills/mapgen/legata_site.py from config/map/pa/balboa/sea.s3db (MAPGEN §4.3); regenerate, do not edit
+# Zone:         (OwnShip,TrafficSeparationScheme) is the zone the vessel is in, of the types the ZoneRule module in rules.yaml watches
+
+# No anchoring - restricted or precautionary area Balboa.PrecautionaryArea.1 (osm:way/830870645)
+clause['Balboa.PrecautionaryArea.1.NoAnchoring']:{
+    : {
+        condition: {
+            :((OwnShip,TrafficSeparationScheme).Name in ['Balboa.PrecautionaryArea.1.1', 'Balboa.PrecautionaryArea.1.2']) and ((OwnShip,TrafficSeparationScheme).InRange == true)
+            }
+        assure: {
+            :OwnShip.Status not in [Vessel.Status.ANCHORED]
+            }
+    }
+}

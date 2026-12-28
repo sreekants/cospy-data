@@ -1,0 +1,123 @@
+# Description:  Vancouver local rules - traffic separation scheme (COLREG Rule 10)
+# Generated:    by .claude/skills/mapgen/legata_site.py from config/map/ca/vancouver/sea.s3db (MAPGEN §4.3); regenerate, do not edit
+# Zone:         (OwnShip,TrafficSeparationScheme) is the zone the vessel is in, of the types the ZoneRule module in rules.yaml watches
+
+# Rule 10(b)(i): proceed in Vancouver.TSS.SoutheastBound.1 in its general direction of traffic flow (SoutheastBound; simulator heading 45, 0 = east, y south) within 45 degrees; Rule 10(c): or cross it at right angles (within 15 degrees)
+clause['Vancouver.TSS.SoutheastBound.1.Direction']:{
+    : {
+        condition: {
+            :((OwnShip,TrafficSeparationScheme).Name in ['Vancouver.TSS.SoutheastBound.1.1']) and ((OwnShip,TrafficSeparationScheme).InRange == true) and (OwnShip.Velocity > 0.5)
+            }
+        assure: {
+            :(OwnShip.Heading in angle(0, 90)) or (OwnShip.Heading in angle(120, 150)) or (OwnShip.Heading in angle(300, 330))
+            }
+    }
+}
+
+# Rule 10(g): avoid anchoring in Vancouver.TSS.SoutheastBound.1
+clause['Vancouver.TSS.SoutheastBound.1.NoAnchoring']:{
+    : {
+        condition: {
+            :((OwnShip,TrafficSeparationScheme).Name in ['Vancouver.TSS.SoutheastBound.1.1']) and ((OwnShip,TrafficSeparationScheme).InRange == true)
+            }
+        assure: {
+            :OwnShip.Status not in [Vessel.Status.ANCHORED]
+            }
+    }
+}
+
+# Rule 10(b)(i): proceed in Vancouver.TSS.NorthwestBound.2 in its general direction of traffic flow (NorthwestBound; simulator heading 225, 0 = east, y south) within 45 degrees; Rule 10(c): or cross it at right angles (within 15 degrees)
+clause['Vancouver.TSS.NorthwestBound.2.Direction']:{
+    : {
+        condition: {
+            :((OwnShip,TrafficSeparationScheme).Name in ['Vancouver.TSS.NorthwestBound.2.1']) and ((OwnShip,TrafficSeparationScheme).InRange == true) and (OwnShip.Velocity > 0.5)
+            }
+        assure: {
+            :(OwnShip.Heading in angle(180, 270)) or (OwnShip.Heading in angle(300, 330)) or (OwnShip.Heading in angle(120, 150))
+            }
+    }
+}
+
+# Rule 10(g): avoid anchoring in Vancouver.TSS.NorthwestBound.2
+clause['Vancouver.TSS.NorthwestBound.2.NoAnchoring']:{
+    : {
+        condition: {
+            :((OwnShip,TrafficSeparationScheme).Name in ['Vancouver.TSS.NorthwestBound.2.1']) and ((OwnShip,TrafficSeparationScheme).InRange == true)
+            }
+        assure: {
+            :OwnShip.Status not in [Vessel.Status.ANCHORED]
+            }
+    }
+}
+
+# Rule 10(b)(i): proceed in Vancouver.TSS.SoutheastBound.3 in its general direction of traffic flow (SoutheastBound; simulator heading 45, 0 = east, y south) within 45 degrees; Rule 10(c): or cross it at right angles (within 15 degrees)
+clause['Vancouver.TSS.SoutheastBound.3.Direction']:{
+    : {
+        condition: {
+            :((OwnShip,TrafficSeparationScheme).Name in ['Vancouver.TSS.SoutheastBound.3.1']) and ((OwnShip,TrafficSeparationScheme).InRange == true) and (OwnShip.Velocity > 0.5)
+            }
+        assure: {
+            :(OwnShip.Heading in angle(0, 90)) or (OwnShip.Heading in angle(120, 150)) or (OwnShip.Heading in angle(300, 330))
+            }
+    }
+}
+
+# Rule 10(g): avoid anchoring in Vancouver.TSS.SoutheastBound.3
+clause['Vancouver.TSS.SoutheastBound.3.NoAnchoring']:{
+    : {
+        condition: {
+            :((OwnShip,TrafficSeparationScheme).Name in ['Vancouver.TSS.SoutheastBound.3.1']) and ((OwnShip,TrafficSeparationScheme).InRange == true)
+            }
+        assure: {
+            :OwnShip.Status not in [Vessel.Status.ANCHORED]
+            }
+    }
+}
+
+# Rule 10(b)(i): proceed in Vancouver.TSS.NorthwestBound.4 in its general direction of traffic flow (NorthwestBound; simulator heading 225, 0 = east, y south) within 45 degrees; Rule 10(c): or cross it at right angles (within 15 degrees)
+clause['Vancouver.TSS.NorthwestBound.4.Direction']:{
+    : {
+        condition: {
+            :((OwnShip,TrafficSeparationScheme).Name in ['Vancouver.TSS.NorthwestBound.4.1']) and ((OwnShip,TrafficSeparationScheme).InRange == true) and (OwnShip.Velocity > 0.5)
+            }
+        assure: {
+            :(OwnShip.Heading in angle(180, 270)) or (OwnShip.Heading in angle(300, 330)) or (OwnShip.Heading in angle(120, 150))
+            }
+    }
+}
+
+# Rule 10(g): avoid anchoring in Vancouver.TSS.NorthwestBound.4
+clause['Vancouver.TSS.NorthwestBound.4.NoAnchoring']:{
+    : {
+        condition: {
+            :((OwnShip,TrafficSeparationScheme).Name in ['Vancouver.TSS.NorthwestBound.4.1']) and ((OwnShip,TrafficSeparationScheme).InRange == true)
+            }
+        assure: {
+            :OwnShip.Status not in [Vessel.Status.ANCHORED]
+            }
+    }
+}
+
+# Rule 10(e): do not enter Vancouver.TSS.SeparationZone.1 except to cross, join or leave a lane, in an emergency, or to fish in it
+clause['Vancouver.TSS.SeparationZone.1.Entry']:{
+    : {
+        condition: {
+            :((OwnShip,TrafficSeparationScheme).Name in ['Vancouver.TSS.SeparationZone.1.1']) and ((OwnShip,TrafficSeparationScheme).InRange == true) and (OwnShip.Operation not in [Vessel.Operation.FISHING])
+            }
+        assure: {
+            :(OwnShip,TrafficSeparationScheme).InRange == false
+            }
+    }
+}
+
+# Rule 10(e): do not enter Vancouver.TSS.SeparationZone.2 except to cross, join or leave a lane, in an emergency, or to fish in it
+clause['Vancouver.TSS.SeparationZone.2.Entry']:{
+    : {
+        condition: {
+            :((OwnShip,TrafficSeparationScheme).Name in ['Vancouver.TSS.SeparationZone.2.1']) and ((OwnShip,TrafficSeparationScheme).InRange == true) and (OwnShip.Operation not in [Vessel.Operation.FISHING])
+            }
+        assure: {
+            :(OwnShip,TrafficSeparationScheme).InRange == false
+            }
+    }
+}

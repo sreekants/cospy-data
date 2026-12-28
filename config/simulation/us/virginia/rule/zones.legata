@@ -1,0 +1,15 @@
+# Description:  Virginia local rules - restricted and regulated zones
+# Generated:    by .claude/skills/mapgen/legata_site.py from config/map/us/virginia/sea.s3db (MAPGEN §4.3); regenerate, do not edit
+# Zone:         (OwnShip,TrafficSeparationScheme) is the zone the vessel is in, of the types the ZoneRule module in rules.yaml watches
+
+# Military area: no entry (activation is not modelled, so always closed) - military area Virginia.MilitaryArea.LambertSPointDepermingStation (osm:way/617914309)
+clause['Virginia.MilitaryArea.LambertSPointDepermingStation.NoEntry']:{
+    : {
+        condition: {
+            :((OwnShip,TrafficSeparationScheme).Name in ['Virginia.MilitaryArea.LambertSPointDepermingStation.1', 'Virginia.MilitaryArea.LambertSPointDepermingStation.2']) and ((OwnShip,TrafficSeparationScheme).InRange == true)
+            }
+        assure: {
+            :(OwnShip,TrafficSeparationScheme).InRange == false
+            }
+    }
+}

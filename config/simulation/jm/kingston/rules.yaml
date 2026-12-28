@@ -1,0 +1,2 @@
+packages:
+  modules:  # No local rules: the map has no regulated zones (legata_site.py, MAPGEN §4.3)
